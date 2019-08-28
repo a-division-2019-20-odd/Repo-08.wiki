@@ -40,3 +40,7 @@
 ***
 > ### **9)PNEUMATIC CYLINDER [12]**
 ***
+![Fig.9](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/420.jpg)
+***
+> ### **10)ARDUINO UNO BOARD [7]**
+***
