@@ -15,5 +15,11 @@
 
 ![Fig.3](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/download%20(1).jpg)
 ***
+
 > ### **4)FINAL CIRCUIT SCHEME OF SEMI-AUTOMATIC PAPER BAG MAKING MACHINE [12]**
+***
+![Fig.4](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/download%20(2).jpg)
+
+***
+> ### **5)ARDUINO MICROCONTROLLER [10]**
 ***
