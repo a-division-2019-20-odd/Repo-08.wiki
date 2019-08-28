@@ -7,4 +7,12 @@ Now for constructing the semi-automatic paper bag making machine, which is nothi
 
 ### **COMPONENTS TABLE**   
 
-|
+|  S.NO  |    ELECTRONICS  COMPONENTS    |  S.NO  |    MECHANICAL COMPONENTS     |
+|--------|-------------------------------|--------|------------------------------|
+|   01   |   ARDUINO UNO BOARD           |   01   |    JOHNSON GEAR MOTOR        |
+|   02   |   L293D MOTOR DRIVER CIRCUITS |   02   |    CONVEYORS                 |
+|   03   |   DC MOTORS                   |   03   |    ROLLERS                   |
+|   04   |   MICROCONTROLLERS            |   04   |    STUDS                     |
+|   05   |   AC MOTOR                    |   05   |    FRAMES                    |
+|   06   |   IR SENSORS                  |   06   |    PNEUMATIC CYLINDERS       |
+|        |                               |   07   |    SHAFTS                    |
