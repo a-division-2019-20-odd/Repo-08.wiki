@@ -3,7 +3,7 @@ Now as the solution to the problem of an efficient alternative for plastic bags 
    
 ### **PAPER BAG MAKING MACHINE**
 ***
-Now for constructing the semi-automatic paper bag making machine, which is nothing but mechatronics equipment consisting of mechanical and electrical components, we need to know the components which are used and will be used in the project with their principles.
+Now for constructing the semi-automatic paper bag making machine, which is nothing but mechatronics equipment consisting of mechanical and electrical components, we need to know the components which are used and will be used in the project with their principles.[1][2][3][4][5][6][7][8][9][10][11][12][13]
 
 ### **COMPONENTS TABLE**   
 
@@ -17,4 +17,3 @@ Now for constructing the semi-automatic paper bag making machine, which is nothi
 |   06   |   IR SENSORS                  |   06   |    PNEUMATIC CYLINDERS       |
 |        |                               |   07   |    SHAFTS                    |   
 
-[1][2][3][4][5][6][7][8][9][10][11][12][13]
