@@ -29,7 +29,11 @@ large” the country of Warwick, England patent no. 820,071, May 8, 1906.
 
 [13] S.Shashank, Rajath, Nayan Kumar .V, Harish A.G, S.M. Narasimhan. [3] “Portable Paper-Bag Making
 Machine”, International Journal of Engineering Science and Computing, Volume 7 Issue No.4, April
-2017.     
+2017. 
+
+[14] Rahul Mishra “manufacturing paper bag: semiautomatic” IJTIMESImpact Factor: 5.22 (SJIF-2017), eISSN: 2455-2585 Volume 4, Issue 6, June-2018.    
+
+   
  
    
 
