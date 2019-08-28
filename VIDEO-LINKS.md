@@ -1,0 +1,9 @@
+**HERE ARE SOME OF THE VIDEOS RELATED TO PAPER BAG MAKING MACHINES:**
+***
+
+[PAPER BAG MAKING MACHINE V-1](https://youtu.be/ugRfCBE9LGA)
+***
+[PAPER BAG MAKING MACHINE V-2](https://youtu.be/rkwsjiOxDx0)
+***
+[PAPER BAG MAKING MACHINE V-3](https://youtu.be/mNfJ_ulI9ZI)
+***
