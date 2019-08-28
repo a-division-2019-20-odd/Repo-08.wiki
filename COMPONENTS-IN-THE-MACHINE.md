@@ -16,3 +16,4 @@ Now for constructing the semi-automatic paper bag making machine, which is nothi
 |   05   |   AC MOTOR                    |   05   |    FRAMES                    |
 |   06   |   IR SENSORS                  |   06   |    PNEUMATIC CYLINDERS       |
 |        |                               |   07   |    SHAFTS                    |
+[1][2][3][4][5][6][7][8][9][10][11][12][13]
