@@ -23,3 +23,8 @@
 ***
 > ### **5)ARDUINO MICROCONTROLLER [10]**
 ***
+![Fig.5](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/123.png)
+***
+
+> ### **6)IR SENSORS [11]**
+***
