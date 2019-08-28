@@ -30,5 +30,9 @@
 ***
 ![Fig.6](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/423.jpg)
 ***
-> ### **7)L293D MOTOR CIRCUIT C0NTROLLED ROBOTIC ARM**
+> ### **7)L293D MOTOR CIRCUIT C0NTROLLED ROBOTIC ARM [15]**
+***
+![Fig.7](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/200.jpg)
+***
+> ### **8)ANOTHER DESIGN OF PAPER BAG MAKING MACHINE [14]**
 ***
