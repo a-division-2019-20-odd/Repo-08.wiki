@@ -3,3 +3,8 @@ Now as the solution to the problem of an efficient alternative for plastic bags 
    
 ### **PAPER BAG MAKING MACHINE**
 ***
+Now for constructing the semi-automatic paper bag making machine, which is nothing but mechatronics equipment consisting of mechanical and electrical components, we need to know the components which are used and will be used in the project with their principles.
+
+### **COMPONENTS TABLE**   
+
+|
