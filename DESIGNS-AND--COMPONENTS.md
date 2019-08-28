@@ -36,3 +36,7 @@
 ***
 > ### **8)ANOTHER DESIGN OF PAPER BAG MAKING MACHINE [14]**
 ***
+![Fig.8](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/700.png)
+***
+> ### **9)PNEUMATIC CYLINDER [12]**
+***
