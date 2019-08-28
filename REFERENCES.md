@@ -21,5 +21,15 @@ large” the country of Warwick, England patent no. 820,071, May 8, 1906.
 
 [9] Thivanka Kasun Gunawardena, P R Dadigamuwa and B G D A Madhusanka, “Low-Cost Automated Machine for Paper Gathering and Folding” in European Journal of Advances in Engineering and Technology, 2015, 2(2): 40- 43 Research Article ISSN: 2394 - 658X.    
 
-[10] David. H.Myszka, “Machines And Mechanisms Applied Kinematic Analysis”, Prentice-Hall,2012.    
+[10] David. H.Myszka, “Machines And Mechanisms Applied Kinematic Analysis”, Prentice-Hall,2012.
+
+[11] N. R. Patil, Jonathan Lobo, AqueelMadki, RohitBhande, ShripadBodhankar. “Automated Paper Bag Making Machine”, in May 2017 IJIRT, Volume 3 Issue 12, ISSN: 2349-600.  
+
+[12] Mangesh M. Daundkar, Mrs Bhairavi N. Savan. “An Optimized Embedded System for Automated Paper Bag Production”, International Journal of Advanced Research in Electronics and Communication Engineering (IJARECE), Volume 5, Issue 1, January 2016.    
+
+[13] S.Shashank, Rajath, Nayan Kumar .V, Harish A.G, S.M. Narasimhan. [3] “Portable Paper-Bag Making
+Machine”, International Journal of Engineering Science and Computing, Volume 7 Issue No.4, April
+2017.     
+ 
+   
 
