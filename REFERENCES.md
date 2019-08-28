@@ -27,13 +27,11 @@ large” the country of Warwick, England patent no. 820,071, May 8, 1906.
 
 [12] Mangesh M. Daundkar, Mrs Bhairavi N. Savan. “An Optimized Embedded System for Automated Paper Bag Production”, International Journal of Advanced Research in Electronics and Communication Engineering (IJARECE), Volume 5, Issue 1, January 2016.    
 
-[13] S.Shashank, Rajath, Nayan Kumar .V, Harish A.G, S.M. Narasimhan. [3] “Portable Paper-Bag Making
-Machine”, International Journal of Engineering Science and Computing, Volume 7 Issue No.4, April
-2017. 
+[13] S.Shashank, Rajath, Nayan Kumar .V, Harish A.G, S.M. Narasimhan. [3] “Portable Paper-Bag Making Machine”, International Journal of Engineering Science and Computing, Volume 7 Issue No.4, April 2017. 
 
-[14] Rahul Mishra “manufacturing paper bag: semiautomatic” IJTIMESImpact Factor: 5.22 (SJIF-2017), eISSN: 2455-2585 Volume 4, Issue 6, June-2018.    
+[14] Rahul Mishra “manufacturing paper bag: semiautomatic” IJTIMESImpact Factor: 5.22 (SJIF-2017), ISSN: 2455-2585 Volume 4, Issue 6, June-2018.    
 
-   
+[15] Muthu S.S., Li Y., Hu J.Y., Mok P.Y. An Exploratory Comparative Study on EcoImpact of Paper and Plastic Bags, Journal of Fibre Bioengineering and Informatics, 1.4: 307-320, (2009).   
  
    
 
