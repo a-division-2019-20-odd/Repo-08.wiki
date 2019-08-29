@@ -27,11 +27,11 @@ Unquestionably paper bags form the foundation of most food packaging needs becau
 Coffee bags – they are available in different content
 carrying capacity such as 0.5 lb,2lb, 5 lb, etc. to make them even more effective, they are grease resistant.    
 
-1)Candy/bakery bags –perfect for a variety of foods.
-2)Bread bags
-3)Glassine bags
-4)Cookie and sandwich bags – these are moisture and grease resistant.
-5)Chicken carry bags
+1)Candy/bakery bags –perfect for a variety of foods.     
+2)Bread bags    
+3)Glassine bags    
+4)Cookie and sandwich bags – these are moisture and grease resistant.    
+5)Chicken carry bags     
 
 
 
