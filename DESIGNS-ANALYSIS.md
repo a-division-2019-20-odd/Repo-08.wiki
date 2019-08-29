@@ -28,7 +28,11 @@ making mechanism.[7]
 * A **leadscrew** (or lead screw), also known as a power screw or translation screw, is a screw used as a linkage in a machine, to translate turning motion into linear motion. ... Common applications are linear actuators, machine slides (such as in machine tools), vises, presses, and jacks.    
 * A threaded rod, also known as a **stud**, is a relatively long rod that is threaded on both ends; the thread may extend along the complete length of the rod. They are designed to be used in tension. Threaded rod in bar stock form is often called all-thread.   
 * 3 Motors are used to produce torque, especially they are DC Motors.    
-* **Sheet Metal** is used in fabricating rollers and conveyors and finally in assembling.
+* **Sheet Metal** is used in fabricating rollers and conveyors and finally in assembling.     
+
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/1.jpg)[Fig.2 ARDUINO UNO BOARD][6]    
+  
+
 
 
 
