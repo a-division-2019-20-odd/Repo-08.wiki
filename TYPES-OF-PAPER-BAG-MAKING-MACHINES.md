@@ -16,7 +16,7 @@ developed to solve problems earlier associated with the other systems. For this 
 * They consume power in the range of 3 to 4 HP motor.
 * Made of stainless steel, therefore, are rust and corrosion-free.[3]    
 
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/HUHG79GY7.jpg)[Fig.11 Fully Automatic Paper Bag Making Machine][9]
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/HUHG79GY7.jpg)[Fig.13 Fully Automatic Paper Bag Making Machine][9]
    
 
     
@@ -40,4 +40,4 @@ In simple terms, a semi-automatic machine control process isn’t wholly automat
 * The machine length and width vary depending on the dimension of the machine whether large, medium or small size.     
 * It consumes little amount of power.[6]     
 
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/images.jpg)[Fig.12 Semi Automatic Paper Bag Making Machine][10]    
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/images.jpg)[Fig.14 Semi Automatic Paper Bag Making Machine][10]    
