@@ -1,4 +1,6 @@
-> ### LET US GO THROUGH SOME OF THE DESIGNS:     
+> ### LET US GO THROUGH SOME OF THE DESIGNS: 
+***
+    
 
 ### **1. Industrial Automated Paper Bag making machine.**    
 
@@ -77,4 +79,7 @@ making mechanism.[7]
 |FABRICATION       |  3000 |
 |ASSEMBLING        |  3000 |
 |OTHER PROCESS CHARGES| 2000 |
-|TOTAL             | 14450 |
+|TOTAL             | 14450 | 
+
+***
+   
