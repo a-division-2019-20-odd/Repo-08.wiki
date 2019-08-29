@@ -7,3 +7,9 @@
 ***
 [PAPER BAG MAKING MACHINE V-3](https://youtu.be/mNfJ_ulI9ZI)
 ***
+[PAPER BAG MAKING MACHINE V-4](https://www.youtube.com/watch?v=DBBumnhMcJs)
+***
+[PAPER BAG MAKING MACHINE V-5](https://www.youtube.com/watch?v=pj515pFk6Hk)
+***
+
+
