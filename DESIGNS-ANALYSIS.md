@@ -1,9 +1,11 @@
 > ### LET US GO THROUGH SOME OF THE DESIGNS:     
 
-**1. Automated paper bag making machine.**    
+### **1. Automated paper bag making machine.**    
 
 The output of the system developed is a paper envelope when a paper is an input into the machine. This machine mainly consists of components namely MS frame, belt and conveyor, motor, folding machine and electronics circuit. Paper is inserted in the machine which will pass to the folding mechanism by using a belt and conveyor. The lead screw mechanism is used in the system to apply glue on the paper. Three motors are used in the system which is used to operate conveyor, lead screw and folding mechanism. The electronics circuit consist of Arduino and two L293D which able to control the whole envelope
-making mechanism.[7] 
+making mechanism.[7]     
+
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/kraft-paper-bag-making-machine-250x250.jpg)[Fig.1 Automated paper bag making machine] [7]
   
 
 |ELECTRICAL COMPONENTS | MECHANICAL COMPONENTS |
@@ -20,4 +22,46 @@ making mechanism.[7]
  
 [7]
 
-* **The Arduino Uno board** is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack and a reset button. This contains all the required support needed for the microcontroller. To get started, they are simply connected to a computer with a USB cable or with an AC-to-DC adapter or battery. Arduino Uno Board varies from all other boards and they will not use the FTDI USB-to-serial driver chip in them. It is featured by the Atmega16U2 (Atmega8U2 up to version R2) programmed as a USB-to-serial converter.   
+* **The Arduino Uno board** is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack and a reset button. This contains all the required support needed for the microcontroller. To get started, they are simply connected to a computer with a USB cable or with an AC-to-DC adapter or battery. Arduino Uno Board varies from all other boards and they will not use the FTDI USB-to-serial driver chip in them. It is featured by the Atmega16U2 (Atmega8U2 up to version R2) programmed as a USB-to-serial converter.    
+* The **L293D** is a 16-pin Motor Driver IC which can control a set of two DC motors simultaneously in any direction. The L293D is designed to provide bidirectional drive currents of up to 600 mA (per channel) at voltages from 4.5 V to 36 V (at pin 8!). We can use it to control small dc motors - toy motors.     
+* **Johnson Gear Motor** is a simple DC motor featuring metal gearbox for driving the shaft of the motor, so it is a mechanically commutated electric motor which is powered from DC supply. The Johnson Geared Motors are known for their compact size and massive torque-speed characteristic.    
+* A **leadscrew** (or lead screw), also known as a power screw or translation screw, is a screw used as a linkage in a machine, to translate turning motion into linear motion. ... Common applications are linear actuators, machine slides (such as in machine tools), vises, presses, and jacks.    
+* A threaded rod, also known as a **stud**, is a relatively long rod that is threaded on both ends; the thread may extend along the complete length of the rod. They are designed to be used in tension. Threaded rod in bar stock form is often called all-thread.   
+* 3 Motors are used to produce torque, especially they are DC Motors.    
+* **Sheet Metal** is used in fabricating rollers and conveyors and finally in assembling.
+
+
+ 
+
+### **Advantages:-**
+
+(a)It cuts down the need for labour in the paper industry.    
+(b) By choosing high-quality paper bags, you are adding a professional appeal that consumers love and appreciate.    
+(c)There is less energy required to recycle paper bags as compared to plastic.    
+(d)The automatic machine saves the working capacity of a person and helps to maximize the production level.    
+(e)The foremost benefit of manufacturing paper bag from the automatic machine is it is the finest quality one can achieve.        
+
+### ****Disadvantages:-****
+
+(a)As these machines are costly, they are difficult to maintain and repair.    
+(b)Machines are difficult to understand set and operate.          
+(c)When a man /women are used to machines doing all the work he or she is prone to health challenges like depression, obesity, and hypertension.     
+(d)They need to be greased at regular intervals of time.     
+(e)Machines emit harmful gases.         
+
+### ****COST ANALYSIS****   
+
+|    COMPONENTS    | COST  |
+|------------------|-------|
+|ARDUINO UNO BOARD |  900  |
+|L293D(2)          |  800  |
+|MOTORS(3)         |  2100 |
+|SHEET METAL       |  200  |
+|CONVEYOR          |  1000 |
+|ROLLER            |  400  |
+|STUD              |  150  |
+|FRAME             |  900  |
+|FABRICATION       |  3000 |
+|ASSEMBLING        |  3000 |
+|OTHER PROCESS CHARGES| 2000 |
+|TOTAL             | 14450 |
