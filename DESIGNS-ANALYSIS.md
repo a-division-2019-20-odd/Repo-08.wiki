@@ -11,7 +11,7 @@ making mechanism.[7]
 |ELECTRICAL COMPONENTS | MECHANICAL COMPONENTS |
 |----------------------|-----------------------|
 |ARDUINO UNO BOARD     | JOHNSON GEAR MOTOR    |
-|L293D MOTOR CIRCUITS  | LEAD SCREW MOTOR      |
+|L293D MOTOR DRIVER    | LEAD SCREW MOTOR      |
 |                      | FRAME                 |
 |                      | BELT                  |
 |                      | STUD                  |
@@ -30,7 +30,15 @@ making mechanism.[7]
 * 3 Motors are used to produce torque, especially they are DC Motors.    
 * **Sheet Metal** is used in fabricating rollers and conveyors and finally in assembling.     
 
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/1.jpg)[Fig.2 ARDUINO UNO BOARD][6]    
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/1.jpg)[Fig.2 ARDUINO UNO BOARD][6]     
+ 
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/2.png)[Fig.3 L293D MOTOR DRIVER BOARD][9]   
+
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/3.jpg)[Fig.4 JOHNSON GEARED MOTOR ][8]    
+
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/4.jpg)[Fig.5 STUD][10]   
+ 
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/5.jpg)[Fig.6 LEADSCREW MOTOR][8]
   
 
 
