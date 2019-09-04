@@ -1,0 +1,76 @@
+
+***
+
+### **THE OBJECTIVES ARE:**    
+     
+_**1)AUTOMATIC**_      
+_**2)PORTABILITY**_      
+_**3)USER-FRIENDLY**_      
+_**4)AESTHETIC LOOK**_      
+_**5)RUN ON BATTERIES**_      
+***
+     
+
+> ## **PAIR-WISE COMPARISON CHART(PCC)**
+***
+
+
+|     OBJECTIVES       |    AUTOMATIC    |    PORTABILITY   |    USER-FRIENDLY    |    AESTHETIC LOOK    | TOTAL |
+|----------------------|-----------------|------------------|---------------------|----------------------|-------|
+| **AUTOMATIC**        |     -----       |         1        |         1           |          1           |   3   |
+| **PORTABILITY**      |        0        |       -----      |         1           |          0           |   1   |
+| **USER-FRIENDLY**    |        0        |         0        |        -----        |          0           |   0   | 
+| **AESTHETIC LOOK**   |        0        |         1        |         1           |         -----        |   2   | 
+***
+    
+
+
+### **THE OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE AND THE LIST IS:**     
+
+_**1)AUTOMATIC**_         
+_**2)AESTHETIC LOOK**_         
+_**3)PORTABILITY**_          
+_**4)USER-FRIENDLY**_              
+***
+ 
+
+>#   **PROBLEM DEFINITION VERSION 1.1:** 
+***
+  
+
+_**DESIGN AN AUTOMATIC PAPER BAG MAKING MACHINE WHICH SHOULD PRODUCE PAPER BAGS OF AESTHETIC LOOK, WHICH IS PORTABLE AND USER-FRIENDLY.**_ 
+***
+   
+### **THE CONSTRAINTS ARE:**
+
+_**1)BUDGET OF MAXIMUM OF 3000 Rs.**_      
+_**2)SIZE OF THE MACHINE BE 2 ft X 2 ft.**_      
+_**3)PRODUCE GROCERY PAPER BAGS.**_      
+_**4)BAGS SHOULD HOLD 150-250g OF GROCERIES IN IT.**_     
+_**5)PAPER BAG MUST HAVE FLAT BASE.**_      
+***
+     
+
+
+> # **PROBLEM DEFINITION VERSION 1.2:** 
+***
+  
+
+_**DESIGN AN AUTOMATIC PAPER BAG MAKING MACHINE OF SIZE OF THE MACHINE BE 2 ft X 2 ft, WHICH SHOULD PRODUCE GROCERY PAPER BAGS, WHICH ARE OF AESTHETIC LOOK, WHICH IS PORTABLE, USER-FRIENDLY AND BAGS SHOULD HOLD 150-250g OF GROCERIES IN IT AS WELL AS THEY MUST HAVE FLAT BASE.**_
+***
+
+
+### **THE FUNCTIONS ARE:**   
+
+_**1)WIRELESS CONTROL.**_    
+_**2)INDICATION OF COMPLETION OF THE PROCESS BY AN ALARM.**_     
+_**3)INDICATION OF SHORTAGE OF PAPERS IN THE MACHINE BY A BEEP SOUND.**_          
+***
+
+
+> # **PROBLEM DEFINITION VERSION 1.3:** 
+***
+ 
+
+_**DESIGN AN AUTOMATIC PAPER BAG MAKING MACHINE OF SIZE OF THE MACHINE BE 2 ft X 2 ft, WHICH SHOULD PRODUCE GROCERY PAPER BAGS, WHICH ARE OF AESTHETIC LOOK, WHICH OPERATES ON WIRELESS CONTROL, PORTABLE, USER-FRIENDLY, WHERE THE BAGS SHOULD HOLD 150-250g OF GROCERIES IN IT AS WELL AS THEY MUST HAVE FLAT BASE AND WHERE THE INDICATION OF COMPLETION OF THE PROCESS AND INDICATION OF SHORTAGE OF PAPERS IN THE MACHINE IS INDICATED BY AN ALARM AND A BEEP SOUND RESPECTIVELY.**_
+***
