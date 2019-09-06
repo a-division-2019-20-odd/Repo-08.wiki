@@ -41,3 +41,12 @@ In simple terms, a semi-automatic machine control process isn’t wholly automat
 * It consumes little amount of power.[6]     
 
 ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/images.jpg)[Fig.14 Semi Automatic Paper Bag Making Machine][10]    
+
+### Roll fed paper bag making machine:
+
+This machine is specially designed to make paper shopping bags with handles online fully automatically. It can form the paper bag in one process from the paper roll, handle patching, side gluing, tube forming cutting, bottom creasing gluing and forming to bags collection in the control of eight servo motors to ensure the high precision and stability, simple maintenance and high efficiency. PLC touch-screen system is applied to ensure the convenient adjustment of paper bags’size, and with featured of easy operation and high accuracy.
+
+[information link](https://www.indiamart.com/proddetail/roll-fed-square-bottom-paper-bag-machine-14698556033.html)
+
+
+![](https://5.imimg.com/data5/IR/RC/MY-23634420/roll-feeding-squiar-bottom-paper-cover-making-machine-auto-500x500.png)
