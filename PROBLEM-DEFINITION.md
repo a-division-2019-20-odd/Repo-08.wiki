@@ -1,5 +1,5 @@
 _NEED STATEMENT_: **PAPER BAG MAKING MACHINE**       
-_DESIGNERS_: **VIJAY SHIVABASAPPA ANGADI, SHRIHARI N, VISHAL RAMDURG, PRITHVIRAJ CHETNIS**       
+_DESIGNERS_: **VIJAY SHIVABASAPPA ANGADI, SHRI HARI N, VISHAL RAMDURG, PRITHVIRAJ CHETNIS**       
 _CLIENTS_: **SUSHMA V**        
 _USERS_: **CUSTOMERS(HERE THE CUSTOMERS ARE THE GUIDES, FACULTIES, STUDENTS)**
 ***
@@ -85,8 +85,8 @@ Design a safe, automatic, portable, long-lasting paper bag making machine which 
 ### **THE CONSTRAINTS ARE:**
 
 _**1)Budget is 3000 Rs only.**_      
-_**2)Size of the machine be 2 ft X 2 ft.**_            
-_**3)The paper bags must be able to hold the weight 100g of groceries in it.**_     
+_**2)Size of the machine is 2 ft X 2 ft.**_            
+_**3)The paper bags must be able to hold the weight of 100g of groceries in it.**_     
 _**4)The paper bags must have flat base.**_        
 _**5)The bags must be stitched.**_                        
 _**6)Thickness of the paper bags be in the range 0.2mm-0.5mm.**_          
@@ -97,7 +97,8 @@ _**7)The capacity of the machine is 2 paper bags per minute.**_
 
 > # **PROBLEM DEFINITION VERSION 1.2:** 
 ***
-
+Design a safe, automatic, portable, long-lasting paper bag making machine built at a minimal cost of 3,000 rupees which looks aesthetically impressive, which is user-friendly in terms of ease of operation of the machine by any common man. The
+size of the machine is 2 ft X 2 ft and the paper bags must have a flat base, be stitched, hold the weight of 100g of groceries in it. The thickness of the paper bags is in the range 0.2-0.5 mm and the capacity of the machine is 2 paper bags per minute.
 ***
 
 
@@ -117,6 +118,7 @@ _**8)The machine has a self-cleaning mechanism.**_
 
 > # **PROBLEM DEFINITION VERSION 1.3:** 
 ***
- 
+Design a safe, automatic, portable, long-lasting paper bag making machine built at a minimal cost of 3,000 rupees which looks aesthetically impressive, which is user-friendly in terms of ease of operation of the machine by any common man. The
+size of the machine is 2 ft X 2 ft and the paper bags must have a flat base, be stitched, hold the weight of 100g of groceries in it. The thickness of the paper bags is in the range 0.2-0.5 mm and the capacity of the machine is 2 paper bags per minute. The machine is controlled wirelessly and there are special indications for the shortage of raw materials and process completion. The machine is bulit by the lightweight,long-lasting components and it can be easily operated by a common man. The acts as a glass-cum-safety box and has a self-cleaning mechanism. The machine works on the voltage supply from the batteries.   
 
 ***
