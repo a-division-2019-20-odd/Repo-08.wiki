@@ -48,8 +48,7 @@ _**1)Semi-Automatic**_
 _**2)Portability**_      
 _**3)User-Friendly**_      
 _**4)Aesthetic Look**_         
-_**5)Safety**_                 
-_**6)Long-Lasting**_   
+_**5)Safety**_                   
 ***
      
 
@@ -57,14 +56,14 @@ _**6)Long-Lasting**_
 ***
 
 
-|     OBJECTIVES       |  AUTOMATIC  |  PORTABILITY  | USER-FRIENDLY | AESTHETIC LOOK | SAFTEY | LONG-LASTING | TOTAL |
-|----------------------|-------------|---------------|---------------|----------------|--------|--------------|-------|
-| **SEMI-AUTOMATIC**   |    -----    |      1        |       1       |       1        |   0    |       1      |   4   |
-| **PORTABILITY**      |      0      |    -----      |       1       |       0        |   0    |       1      |   2   |
-| **USER-FRIENDLY**    |      0      |      0        |     -----     |       0        |   0    |       1      |   1   |
-| **AESTHETIC LOOK**   |      0      |      1        |       1       |     -----      |   0    |       1      |   3   |
-| **SAFETY**           |      1      |      1        |       1       |       1        | -----  |       1      |   5   |
-| **LONG-LASTING**     |      0      |      0        |       0       |       0        |   0    |     ------   |   0   |
+|     OBJECTIVES       |  AUTOMATIC  |  PORTABILITY  | USER-FRIENDLY | AESTHETIC LOOK | SAFTEY | TOTAL |
+|----------------------|-------------|---------------|---------------|----------------|--------|-------|
+| **SEMI-AUTOMATIC**   |    -----    |      1        |       1       |       1        |   0    |   3   |
+| **PORTABILITY**      |      0      |    -----      |       1       |       0        |   0    |   1   |
+| **USER-FRIENDLY**    |      0      |      0        |     -----     |       0        |   0    |   0   |
+| **AESTHETIC LOOK**   |      0      |      1        |       1       |     -----      |   0    |   2   |
+| **SAFETY**           |      1      |      1        |       1       |       1        | -----  |   4   |
+
 ***
     
 
@@ -75,8 +74,7 @@ _**1)Safety**_
 _**2)Semi-Automatic**_               
 _**3)Aesthetic Look**_               
 _**4)Portability**_                
-_**5)User-Friendly**_           
-_**6)Long-Lasting**_                      
+_**5)User-Friendly**_                                
 ***  
  
 
