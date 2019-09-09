@@ -114,7 +114,7 @@ size of the machine is 2 ft X 2 ft and the paper bags must have a flat base, be 
 _**1)Wireless Control.**_    
 _**2)Indication of completion of the process by an indication.**_     
 _**3)Indication of the shortage of paper and other raw materials in the machine by another indication.**_        
-_**4)The machine performs all the operations with the supply of electricity from the batteries fixed in it for 3 hours without a break.**_               
+_**4)The machine performs all the operations with the supply of electricity from the batteries fixed in it for a minimum of 3 hours without a break.**_               
 _**5)The machine acts as a glass-cum-safety box.**_       
 _**6)Ease of operation by a common man.**_                
 _**7)The machine is made of components which are light-weight and lasts long.**_          
