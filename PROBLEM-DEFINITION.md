@@ -17,7 +17,7 @@ _USERS_: **CUSTOMERS(HERE THE CUSTOMERS ARE THE GUIDES, FACULTIES, STUDENTS)**
 | 02 |Should the machine be safe?             |         Yes         |     **YES**     |   ----------   |    --------    |
 | 03 |What is the budget of the machine?      |      3,000 Rs       |    ---------    |     **YES**    |    --------    |
 | 04 |What are the dimensions of the machine? |     2 ft X 2 ft     |    ---------    |     **YES**    |    --------    |
-| 05 |What is the capacity of the machine?    | 2 papers per minute |    ---------    |     **YES**    |    --------    |
+| 05 |What is the capacity of the machine?    | 2 paper bags per minute |    ---------    |     **YES**    |    --------    |
 | 06 |Which are the types of paper bags that have to be produced?  |  Grocery Paper Bag     |    ---------    |    --------    |    --------     |
 | 07 |What are the dimensions of the paper bag?|  It should be able to hold the weight of 100g of groceries in it and the dimensions are 7 cm X 10 cm X 13 cm  |    --------    |    **YES**     |    --------     |
 | 08 |Should the machine be portable?         |         Yes         |    **YES**      |    ---------   |   ---------    |
