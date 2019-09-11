@@ -14,7 +14,7 @@ _USERS_: **CUSTOMERS(HERE THE CUSTOMERS ARE THE GUIDES, FACULTIES, STUDENTS)**
 |S.NO|           QUESTIONS SUCH AS            |       ANSWER        |    OBJECTIVE    |   CONSTRAINT   |    FUNCTION    |
 |----|----------------------------------------|---------------------|-----------------|----------------|----------------|
 | 01 |Should the machine be automatic or not? |    Semi-Automatic   |     **YES**     |   ----------   |    --------    |
-| 02 |Should the machine be safe?             |         Yes         |     **YES**     |   ----------   |    --------    |
+| 02 |Should the machine be safe?             |         Yes in terms of The machine can completely be insulated through plastic and covered completely except for the input and output        |     **YES**     |   ----------   |    --------    |
 | 03 |What is the budget of the machine?      |      3,000 Rs       |    ---------    |     **YES**    |    --------    |
 | 04 |What are the dimensions of the machine? | 2 ft X 2 ft X 2 ft  |    ---------    |     **YES**    |    --------    |
 | 05 |What is the rate of production of paper bags?    | 1 paper bag per minute |    ---------    |     **YES**    |    --------    |
