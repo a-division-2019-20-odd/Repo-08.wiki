@@ -24,7 +24,7 @@ _USERS_: **CUSTOMERS(HERE THE CUSTOMERS ARE THE GUIDES, FACULTIES, STUDENTS)**
 | 09 |How should the machine and the paper bags look? |     It must look aesthetically good and impressive   |**YES**|    --------     |    --------     |
 | 10 |What is the thickness of the paper?      |      0.2-0.5 mm     |    --------     |     **YES**    |    --------    |
 | 11 |What is the indication of process completion?| By an indication   |    --------    |    --------     |**YES**|
-| 12 |What is the indication of a shortage of paper and thread? | By another special indication |    --------    |    --------    |**YES**|
+| 12 |What is the indication of a shortage of paper and glue? | By another special indication |    --------    |    --------    |**YES**|
 | 13 |How should the machine be controlled?   |   Wireless Control  |    --------     |    ---------    |**YES**|
 | 14 |Should the paper bag have a flat base?  |        Yes          |    --------     |     **YES**    |    --------    |
 | 15 |Should the bag be glued or stitched?    |       Glued         |    --------     |     **YES**    |    --------    |
@@ -35,7 +35,7 @@ _USERS_: **CUSTOMERS(HERE THE CUSTOMERS ARE THE GUIDES, FACULTIES, STUDENTS)**
 |S.NO|          OBSERVATION AND FROM LIT.SURVEY         |          REQUIREMENTS          |
 |----|--------------------------------------------------|--------------------------------|
 | 01 |Machine must be cheap and best                    |The budget of the machine is 3,000 Rs.|
-| 02 |Paper bag must be the best and has profitable features|The paper bag should have impressive aesthetic looks and it should be stitched, carry heavy quantity, have a flat base and other friendly features |
+| 02 |Paper bag must be the best and has profitable features|The paper bag should have impressive aesthetic looks and it should be glueed, carry heavy quantity, have a flat base and other friendly features |
 | 03 | Machine need to be portable and automatic        |The machine runs on voltage supply by the batteries and the machine is controlled wirelessly|      
 
 ***
@@ -108,7 +108,7 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 
 _**1)Wireless Control.**_    
 _**2)Indication of completion of the process by a buzzer.**_     
-_**3)Indication of the shortage of paper and thread in the machine by an alarm.**_        
+_**3)Indication of the shortage of paper and glue in the machine by an alarm.**_        
 
 ***
 
