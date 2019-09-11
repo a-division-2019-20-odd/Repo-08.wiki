@@ -27,7 +27,7 @@ _USERS_: **CUSTOMERS(HERE THE CUSTOMERS ARE THE GUIDES, FACULTIES, STUDENTS)**
 | 12 |What is the indication of a shortage of paper and thread? | By another special indication |    --------    |    --------    |**YES**|
 | 13 |How should the machine be controlled?   |   Wireless Control  |    --------     |    ---------    |**YES**|
 | 14 |Should the paper bag have a flat base?  |        Yes          |    --------     |     **YES**    |    --------    |
-| 15 |Should the bag be glued or stitched?    |      Stitched       |    --------     |     **YES**    |    --------    |
+| 15 |Should the bag be glued or stitched?    |       Glued         |    --------     |     **YES**    |    --------    |
 | 16 |Should the machine be user-friendly?    |        Yes          |     **YES**     |    ---------   |    --------    |
                                  
 ***
@@ -90,7 +90,7 @@ _**1)Budget is 3000 Rs only.**_
 _**2)Size of the machine is 2 ft X 2 ft.**_            
 _**3)The paper bags must be able to hold the weight of 100g of groceries in it.**_     
 _**4)The paper bags must have flat base.**_        
-_**5)The bags must be stitched.**_                        
+_**5)The bags must be glued.**_                        
 _**6)Thickness of the paper be in the range 0.2mm-0.5mm.**_          
 _**7)The capacity of the machine is 2 paper bags per minute.**_       
 _**8)Dimensions of the paper bags are 7 cm X 10 cm X 13 cm.**_                           
@@ -100,7 +100,7 @@ _**8)Dimensions of the paper bags are 7 cm X 10 cm X 13 cm.**_
 
 > # **PROBLEM DEFINITION VERSION 1.2:** 
 ***
-Design a safe, semi-automatic, portable paper bag making machine built at a minimal cost of 3,000 rupees which looks aesthetically impressive, which is user-friendly. The size of the machine is 2 ft X 2 ft and the paper bags must have a flat base, be stitched, hold the weight of 100g of groceries in it. The thickness of the paper is in the range 0.2-0.5 mm and the capacity of the machine is 2 paper bags per minute. The dimensions of the paper bags are 7 cm X 10 cm X 13 cm.
+Design a safe, semi-automatic, portable paper bag making machine built at a minimal cost of 3,000 rupees which looks aesthetically impressive, which is user-friendly. The size of the machine is 2 ft X 2 ft and the paper bags must have a flat base, be glued, hold the weight of 100g of groceries in it. The thickness of the paper is in the range 0.2-0.5 mm and the capacity of the machine is 2 paper bags per minute. The dimensions of the paper bags are 7 cm X 10 cm X 13 cm.
 ***
 
 
@@ -115,5 +115,5 @@ _**3)Indication of the shortage of paper and thread in the machine by an alarm.*
 
 > # **PROBLEM DEFINITION VERSION 1.3:** 
 ***
-Design a safe, semi-automatic, portable paper bag making machine built at a minimal cost of 3,000 rupees which looks aesthetically impressive, which is user-friendly. The size of the machine is 2 ft X 2 ft and the paper bags must have a flat base, be stitched, hold the weight of 100g of groceries in it. The thickness of the paper is in the range 0.2-0.5 mm and the capacity of the machine is 2 paper bags per minute. The dimensions of the paper bags are 7 cm X 10 cm X 13 cm. The machine is controlled wirelessly and there are specific indications for the shortage of raw materials and process completion. 
+Design a safe, semi-automatic, portable paper bag making machine built at a minimal cost of 3,000 rupees which looks aesthetically impressive, which is user-friendly. The size of the machine is 2 ft X 2 ft and the paper bags must have a flat base, be glued, hold the weight of 100g of groceries in it. The thickness of the paper is in the range 0.2-0.5 mm and the capacity of the machine is 2 paper bags per minute. The dimensions of the paper bags are 7 cm X 10 cm X 13 cm. The machine is controlled wirelessly and there are specific indications for the shortage of raw materials and process completion. 
 ***
