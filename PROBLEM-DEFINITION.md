@@ -107,19 +107,17 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 ### **THE FUNCTIONS ARE:**   
 
 _**1)Wireless Control in terms of operating the machine through mobile phone and for switching it ON and OFF.**_    
-_**2)Indication of completion of the process the shortage of paper and glue in the machine by an alarm.**_     
-_**3)Manually the paper is cut in specified dimensions.**_         
-_**4)Accepting the paper of different dimensions one by one by the machine.**_          
-_**5)Papers of all three dimensions stay at an intermediate place in the machine.**_        
-_**6)First, the flat base is formed.**_       
-_**7)Next, the sides of the bag are formed.**_           
-_**8)The process completes after the paper bags come out.**_        
-_**9)Manually, the handle for the bags is attached.**_               
+_**2)Indication of completion of the process the shortage of paper and glue in the machine by an alarm.**_                   
+_**4)Accepting the paper of different dimensions one by one by the machine.**_                
+_**5)Papers of all three dimensions stay at an intermediate place in the machine.**_             
+_**6)The flat base and sides of the paper bags are formed by folding, interlocking and glueing.**_                
+        
+              
 
 ***
 
 
 > # **PROBLEM DEFINITION VERSION 1.3:** 
 ***
-Design a safe, semi-automatic, portable paper bag making machine built at a minimal cost of 3,000 rupees which looks aesthetically impressive, which is user-friendly. The machine is completely insulated through plastic and covered completely except for the input and output. The machine is user-friendly in terms of ease of operation by a common man as the machine is controlled by mobile with only " ON " and " OFF " options The size of the machine is 2 ft X 2 ft X 2 ft and the paper bags must have a flat base, be glued, hold the weight of 100g of groceries in it. The thickness of the paper is 100 GSM and the rate of production of paper bags is 1 paper bag per minute. The dimensions of the paper bags are 7 cm X 10 cm X 13 cm. The machine is controlled wirelessly in terms of operating the machine through mobile phone and for switching it ON and OFF and there is an alarm for the shortage of raw materials and process completion. Manually the paper is cut in specified dimensions. The machine accepts the papers of different dimensions one by one. Papers of all three dimensions stay at an intermediate place in the machine. First, the flat base is formed. Next, the sides of the bag are formed. The process completes after the paper bags come out. Manually, the handle for the bags is attached.    
+Design a safe, semi-automatic, portable paper bag making machine built at a minimal cost of 3,000 rupees which looks aesthetically impressive, which is user-friendly. The machine is completely insulated through plastic and covered completely except for the input and output. The machine is user-friendly in terms of ease of operation by a common man as the machine is controlled by mobile with only " ON " and " OFF " options The size of the machine is 2 ft X 2 ft X 2 ft and the paper bags must have a flat base, be glued, hold the weight of 100g of groceries in it. The thickness of the paper is 100 GSM and the rate of production of paper bags is 1 paper bag per minute. The dimensions of the paper bags are 7 cm X 10 cm X 13 cm. The machine is controlled wirelessly in terms of operating the machine through mobile phone and for switching it ON and OFF and there is an alarm for the shortage of raw materials and process completion. The machine accepts the papers of different dimensions one by one. Papers of all three dimensions stay at an intermediate place in the machine. The flat base and sides of the paper bags are formed by folding, interlocking and glueing.   
 ***
