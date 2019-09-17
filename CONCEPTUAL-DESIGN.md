@@ -10,6 +10,16 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 |S.No|    User Interaction     |     System Behaviour     |
 |----|-------------------------|--------------------------|
 | 01 | INPUT OF PAPERS OF DIFFERENT SPECIFIED DIMENSIONS | ACCEPT THE PAPERS ONE BY ONE|
+| 02 |     | PAPER IS FOLDED|
+|    |     | PAPER IS INTERLOCKED WITH A CONNECTING MATERIAL|
+|    | BASE FORMATION     | |
+| 03 |     | PAPERS ARE FOLDED|
+|    |     | PAPER IS INTERLOCKED WITH A CONNECTING MATERIAL|
+|    | SIDES FORMATION|
+| 04 |     | STORES THE PAPER BAG|
+|    |     | DISPENSES THE PAPER BAG|
+|    |BAG DISPENSION| 
+
  
 
 
