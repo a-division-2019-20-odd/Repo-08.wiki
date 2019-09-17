@@ -13,15 +13,7 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 
 ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/Review%202-page-001.jpg)
 
-
-
 ***
-
-
-
-
-
-
 |S.No|    User Interaction     |     System Behaviour     |
 |----|-------------------------|--------------------------|
 | 01 | SWITCHING THE MACHINE ON | ACCEPTS THE INPUT|
@@ -41,25 +33,21 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 ***
 ### FUNCTION TREE
 ***
-
-
-
-
- 
-
-
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.2-page-001.jpg)
 ***
+### GLASS BOX MODEL
+***
+
 ### MORPHOLOGICAL CHART
 ***
 
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---------|------|------|------|------|
 |PAPER INPUT|ROBOTIC ARM|BY HAND|CONVEYER BELT|-----|
-|FOLDING| 
+|FOLDING| ARMS | CYLINDERS |  
 |INTERLOCKING| GLUE | THREAD | ADHESIVES  | TAPE  |
-|INDICATION OF PROCESS COMPLETION AND SHORTAGE OF RAW MATERIALS| 
-|DISPENSING THE PAPER BAGS|  CONVEYER BELT | ROBOTIC ARM |
+|INDICATION OF PROCESS COMPLETION AND SHORTAGE OF RAW MATERIALS| ALARM | BUZZER | LED LIGHTS | SIREN | 
+|DISPENSING THE PAPER BAGS| CONVEYER BELT | ROBOTIC ARM | 
 
 
 
