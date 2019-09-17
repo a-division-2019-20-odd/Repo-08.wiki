@@ -7,6 +7,9 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 ***
 
 
+
+
+
 |S.No|    User Interaction     |     System Behaviour     |
 |----|-------------------------|--------------------------|
 | 01 | SWITCHING THE MACHINE ON | ACCEPTS THE INPUT|
