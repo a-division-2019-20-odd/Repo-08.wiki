@@ -26,17 +26,15 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 | 04 ||INDICATION OF PROCESS COMPLETION| 
 | 05 |     | STORES THE PAPER BAG|
 |    |     | DISPENSES THE PAPER BAG|
-|    |     |DISPERSING THE PRODUCED BAG|
 |    |TURNING OFF THE MACHINE|
 ***
 ### FUNCTION TREE
 ***
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.2-2-page-001.jpg)
+
 ***
 ### GLASS BOX MODEL
 ***
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.3-page-001.jpg)
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.3-page-002.jpg)
+
 
 ***
 
