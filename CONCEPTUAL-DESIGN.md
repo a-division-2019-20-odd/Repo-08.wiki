@@ -11,7 +11,7 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 ### BLACK BOX MODEL
 ***
 
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/Review%202.1-page-001.jpg)
 
 ***
 |S.No|    User Interaction     |     System Behaviour     |
