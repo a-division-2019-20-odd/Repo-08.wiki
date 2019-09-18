@@ -18,7 +18,7 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 |----|-------------------------|--------------------------|
 | 01 | SWITCHING THE MACHINE ON | ACCEPTS THE INPUT|
 |    |  | MACHINE STARTS|
-| 02 | INPUT OF PAPERS OF DIFFERENT SPECIFIED DIMENSIONS | ACCEPT THE PAPERS ONE BY ONE|
+| 02 | INSERT OF PAPERS OF DIFFERENT SPECIFIED DIMENSIONS | ACCEPT THE PAPERS ONE BY ONE|
 |    | SELECTING THE COLOR OF PAPER BAG   | |
 | 03 |     | PAPERS ARE FOLDED|
 |    |     | PAPER IS INTERLOCKED WITH A CONNECTING MATERIAL|
