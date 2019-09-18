@@ -22,7 +22,7 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 |    | SELECTING THE COLOR OF PAPER BAG   | |
 | 03 |     | PAPERS ARE FOLDED|
 |    |     | PAPER IS INTERLOCKED WITH A CONNECTING MATERIAL|
-|    | |
+|    |     | PAPER IS GLUED TOGETHER|
 | 04 ||INDICATION OF PROCESS COMPLETION| 
 | 05 |     | STORES THE PAPER BAG|
 |    |     | DISPENSES THE PAPER BAG|
