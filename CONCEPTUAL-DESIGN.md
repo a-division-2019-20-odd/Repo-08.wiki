@@ -16,21 +16,20 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 ***
 |S.No|    User Interaction     |     System Behaviour     |
 |----|-------------------------|--------------------------|
-| 01 | SWITCHING THE MACHINE ON | ACCEPTS THE INPUT|
+| 01 | SWITCHING THE MACHINE ON | ACCEPTS THE INPUT THROUGH MOBILE|
 |    |  | MACHINE STARTS|
-| 02 | INSERT PAPERS OF SPECIFIED DIMENSIONS | ACCEPT THE PAPERS ONE BY ONE|
+| 02 | INSERT PAPERS OF SPECIFIED DIMENSIONS |INDICATES THE PRESENCE OF PAPERS|
+|    |  | ACCEPT THE PAPERS ONE BY ONE|
 |    |     | PAPERS ARE FOLDED|
 |    |     | PAPER IS INTERLOCKED WITH A CONNECTING MATERIAL|
 |    |     | PAPER IS GLUED TOGETHER|
 |    ||INDICATION OF PROCESS COMPLETION| 
 |    |     | STORES THE PAPER BAG|
 |    |     | DISPENSES THE PAPER BAG|
-| 03 |TURNING OFF THE MACHINE|
 ***
 ### FUNCTION TREE
 ***
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.2-3_IDIOTS-page-001.jpg)
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.2-20092000-page-001.jpg)
 ***
 ### GLASS BOX MODEL
 ***
