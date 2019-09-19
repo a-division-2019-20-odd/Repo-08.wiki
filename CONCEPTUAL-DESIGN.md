@@ -30,10 +30,12 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 ### FUNCTION TREE
 ***
 ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.2-3_IDIOTS-page-001.jpg)
+
 ***
 ### GLASS BOX MODEL
 ***
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.3-3_IDIOTS-page-001.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.3-3_IDIOTS-page-002.jpg)
 ***
 
 
