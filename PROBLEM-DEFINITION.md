@@ -108,7 +108,7 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 
 _**1)Machine is operated through mobile phone having only " ON " and " OFF " options..**_    
 _**2)Indication of completion of the process the shortage of paper and glue in the machine by an alarm.**_                   
-_**3)Accepting the paper of different predefined dimensions one by one by the machine.**_                             
+_**3)Accepting the paper of different specific dimensions one by one by the machine.**_                             
 _**4)The flat base and sides of the paper bags are formed by folding, interlocking .**_                
         
               
