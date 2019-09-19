@@ -26,7 +26,7 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 |    ||INDICATION OF PROCESS COMPLETION| 
 |    |     | STORES THE PAPER BAG|
 |    |     | DISPENSES THE PAPER BAG|
-|    |TURNING OFF THE MACHINE|
+| 03 |TURNING OFF THE MACHINE|
 ***
 ### FUNCTION TREE
 ***
