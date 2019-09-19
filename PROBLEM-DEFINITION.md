@@ -25,7 +25,7 @@ _USERS_: **CUSTOMERS(HERE THE CUSTOMERS ARE THE GUIDES, FACULTIES, STUDENTS)**
 | 10 |What is the thickness of the paper?      |      100 GSM    |    --------     |     **YES**    |    --------    |
 | 11 |What is the indication of process completion?| By an alarm   |    --------    |    --------     |**YES**|
 | 12 |What is the indication of a shortage of paper and glue? | By an alarm |    --------    |    --------    |**YES**|
-| 13 |How should the machine be controlled in terms of Switching ON and OFF of the machine?   |   Wireless Control(Especially through the mobile)  |    --------     |    ---------    |**YES**|
+| 13 |How should the machine be controlled in terms of Switching ON and OFF of the machine?   |   Wireless Control  |    --------     |    ---------    |**YES**|
 | 14 |Should the paper bag have a flat base?  |        Yes          |    --------     |     **YES**    |    --------    |
 | 15 |Should the bag be glued or stitched?    |       Glued         |    --------     |     **YES**    |    --------    |
 | 16 |Should the machine be user-friendly?    |        Yes as the machine is controlled by mobile and has only " ON " and " OFF " options         |     **YES**     |    ---------   |    --------    |
