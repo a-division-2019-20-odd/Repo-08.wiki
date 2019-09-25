@@ -21,20 +21,21 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 | 02 | INSERT PAPERS OF SPECIFIED DIMENSIONS |INDICATES THE PRESENCE OF PAPERS|
 |    |  | ACCEPT THE PAPERS ONE BY ONE|
 |    |     | PAPERS ARE FOLDED|
-|    |     | PAPER IS INTERLOCKED WITH A CONNECTING MATERIAL|
+|    |     | PAPER IS INTERLOCKED |
 |    |     | PAPER IS GLUED TOGETHER|
 |    ||INDICATION OF PROCESS COMPLETION| 
 |    |     | STORES THE PAPER BAG|
 |    |     | DISPENSES THE PAPER BAG|
+| 03 | SWITCHING THE MACHINE OFF | ACCEPTS THE INPUT THROUGH MOBILE|
+|    |  | MACHINE STOPS|
 ***
 ### FUNCTION TREE
 ***
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.2-20092000-page-001.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.2-REAL-page-001.jpg)
 ***
 ### GLASS BOX MODEL
 ***
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.3-3_IDIOTS-page-001.jpg)
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.3-3_IDIOTS-page-002.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.3-REAL-page-001.jpg)
 ***
 
 
@@ -43,7 +44,7 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---------|------|------|------|------|
-|PAPER INPUT|ROBOTIC ARM|BY HAND|CONVEYER BELT|-----|
+|PAPER INPUT|ROBOTIC ARM|BY HAND|CONVEYER BELT|
 |FOLDING| MECHANICAL ARMS | CYLINDERS | WOODEN CLAMPS| 
 |INTERLOCKING| GLUE | THREAD | ADHESIVES  | TAPE  |
 |INDICATION OF PROCESS COMPLETION AND SHORTAGE OF RAW MATERIALS| ALARM | BUZZER | LED LIGHTS | BEEP | 
