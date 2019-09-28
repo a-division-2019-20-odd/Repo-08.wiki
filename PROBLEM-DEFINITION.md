@@ -19,7 +19,7 @@ _USERS_: **CUSTOMERS(HERE THE USERS ARE THE GUIDES, FACULTIES, STUDENTS)**
 | 04 |What are the dimensions of the machine? | 2 ft X 2 ft X 2 ft  |    ---------    |     **YES**    |    --------    |
 | 05 |What is the rate of production of paper bags?    | 1 paper bag per minute |    ---------    |     **YES**    |    --------    |
 | 06 |Which are the types of paper bags that have to be produced?  |  Grocery Paper Bag     |    ---------    |    --------    |    --------     |
-| 07 |What are the dimensions of the paper bag?|  It should be able to hold the weight of 100g of groceries in it and the dimensions are 7 cm X 10 cm X 13 cm  |    --------    |    **YES**     |    --------     |
+| 07 |What are the dimensions of the paper bag?|  It should be able to hold the weight of 100g of groceries in it and the dimensions are 15 cm X 15 cm X 15 cm  |    --------    |    **YES**     |    --------     |
 | 08 |Should the machine be portable?         |         Yes         |    **YES**      |    ---------   |   ---------    |
 | 09 |How should the machine and the paper bags look? |     It must look aesthetically good   |**YES**|    --------     |    --------     |
 | 10 |What is the thickness of the paper?      |      100 GSM    |    --------     |     **YES**    |    --------    |
@@ -93,14 +93,14 @@ _**3)The paper bags must be able to hold the weight of 100g of groceries in it.*
 _**4)The paper bags must have flat base.**_                               
 _**5)Thickness of the paper be 100 GSM**_               
 _**6)The rate of production of paper bags is 1 paper bag per minute.**_           
-_**7)Dimensions of the paper bags are 7 cm X 10 cm X 13 cm.**_                               
+_**7)Dimensions of the paper bags are 15 cm X 15 cm X 15 cm.**_                               
 ***
      
 
 
 > # **PROBLEM DEFINITION VERSION 1.2:** 
 ***
-Design a safe, semi-automatic, portable paper bag making machine built at a minimal cost of 3,000 rupees which looks aesthetically impressive, which is user-friendly. The machine is completely insulated through plastic and covered completely. The size of the machine is 2 ft X 2 ft X 2 ft and the paper bags must have a flat base, be glued, hold the weight of 100g of groceries in it. The thickness of the paper is 100 GSM and the rate of production of paper bags is 1 paper bags per minute. The dimensions of the paper bags are 7 cm X 10 cm X 13 cm.
+Design a safe, semi-automatic, portable paper bag making machine built at a minimal cost of 3,000 rupees which looks aesthetically impressive, which is user-friendly. The machine is completely insulated through plastic and covered completely. The size of the machine is 2 ft X 2 ft X 2 ft and the paper bags must have a flat base, be glued, hold the weight of 100g of groceries in it. The thickness of the paper is 100 GSM and the rate of production of paper bags is 1 paper bags per minute. The dimensions of the paper bags are 15 cm X 15 cm X 15 cm.
 ***
 
 
@@ -118,5 +118,5 @@ _**4)The flat base and sides of the paper bags are formed by folding, interlocki
 
 > # **PROBLEM DEFINITION VERSION 1.3:** 
 ***
-Design a safe, semi-automatic, portable paper bag making machine built at a minimal cost of 3,000 rupees which looks aesthetically good, which is user-friendly. The machine is completely insulated through plastic and covered completely. The size of the machine is 2 ft X 2 ft X 2 ft and the paper bags must have a flat base, be glued, hold the weight of 100g of groceries in it. The thickness of the paper is 100 GSM and the rate of production of paper bags is 1 paper bag per minute. The dimensions of the paper bags are 7 cm X 10 cm X 13 cm. The machine is controlled wirelessly and there is an alarm for the shortage of raw materials and process completion. The machine accepts the papers of different predefined dimensions one by one. The flat base and sides of the paper bags are formed by folding followed by interlocking. 
+Design a safe, semi-automatic, portable paper bag making machine built at a minimal cost of 3,000 rupees which looks aesthetically good, which is user-friendly. The machine is completely insulated through plastic and covered completely. The size of the machine is 2 ft X 2 ft X 2 ft and the paper bags must have a flat base, be glued, hold the weight of 100g of groceries in it. The thickness of the paper is 100 GSM and the rate of production of paper bags is 1 paper bag per minute. The dimensions of the paper bags are 15 cm X 15 cm X 15 cm. The machine is controlled wirelessly and there is an alarm for the shortage of raw materials and process completion. The machine accepts the papers of different predefined dimensions one by one. The flat base and sides of the paper bags are formed by folding followed by interlocking. 
 ***
