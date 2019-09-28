@@ -2,3 +2,8 @@
 ***
 | S.NO |   OBJECTIVES    |    WEIGHTAGE    |
 |------|-----------------|-----------------|
+|  01| SAFETY| 8 |
+| 02|SEMI AUTOMATIC|7|
+|03|AESTHETIC LOOK|6|
+|04|PORTABILITY|4|
+|05|USER FRIENDLY|3|
