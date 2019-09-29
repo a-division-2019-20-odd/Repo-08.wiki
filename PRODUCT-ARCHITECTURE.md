@@ -25,19 +25,36 @@
 ***
 | OBJECTIVES | DESIGN IDEA 1 | DESIGN IDEA 2 | DESIGN IDEA 3 | DESIGN IDEA 4 |
 |------------|---------------|---------------|---------------|---------------|
-|SAFETY|   |  D |   | + |
-|SEMI-AUTOMATIC| | D |   | ++ |  
-|AESTHETIC LOOK|  | D |  | ++ |
-|PORTABILITY|   | D |  | ++ |
-|USER-FRIENDLY|  |D |  | ++ | 
-|+SCORE|  | 0 |  | 48 |
-|-SCORE|  | 0 |  | 0 |
-| TOTAL |   | 0 |   | 48 |      
+|SAFETY| +  |  D | + | ++ |
+|SEMI-AUTOMATIC| -| D | + | ++ |  
+|AESTHETIC LOOK| - | D | + | - |
+|PORTABILITY|  - | D | + | ++ |
+|USER-FRIENDLY| + |D | + | ++ | 
+|+SCORE| 11 | 0 | 28 | 44 |
+|-SCORE| 17 | 0 | 0| 6|
+| TOTAL | -6| 0 | 28 | 38 |      
 
 THE BEST CONCEPT SELECTED IS **DESIGN 4**
 
 
 ***
+
+***
+
+### **JUSTIFICATIONS**:- 
+
+***
+|DESIGN IDEA NO.| OBJECTIVE | SCORE GIVEN| JUSTIFICATION|
+|---------------|-----------|
+-----------|--------------|
+|1|SAFETY| 8 | |
+| |SEMI-AUTOMATIC|-7| |
+||AESTHETIC LOOK|-6||
+||PORTABILITY|-4||
+||USER-FRIENDLY|3||
+
+  
+
    
 
 
