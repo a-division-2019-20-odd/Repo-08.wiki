@@ -36,22 +36,51 @@
 
 THE BEST CONCEPT SELECTED IS **DESIGN 4**
 
-
-***
-
 ***
 
 ### **JUSTIFICATIONS**:- 
 
 ***
 |DESIGN IDEA NO.| OBJECTIVE | SCORE GIVEN| JUSTIFICATION|
-|---------------|-----------|
------------|--------------|
+|---------------|-----------|-----------|--------------|
 |1|SAFETY| 8 | |
 | |SEMI-AUTOMATIC|-7| |
-||AESTHETIC LOOK|-6||
-||PORTABILITY|-4||
-||USER-FRIENDLY|3||
+| |AESTHETIC LOOK|-6| |
+| |PORTABILITY|-4| |
+| |USER-FRIENDLY|3| 
+|2|SAFETY| 0 | |
+| |SEMI-AUTOMATIC| 0| |
+| |AESTHETIC LOOK|0| |
+| |PORTABILITY| 0| |
+| |USER-FRIENDLY|0| 
+|3|SAFETY| 8 | |
+| |SEMI-AUTOMATIC|7| |
+| |AESTHETIC LOOK|6| |
+| |PORTABILITY|4| |
+| |USER-FRIENDLY|3| 
+|4|SAFETY| 16 | |
+| |SEMI-AUTOMATIC|14| |
+| |AESTHETIC LOOK|-6| |
+| |PORTABILITY|8| |
+| |USER-FRIENDLY|6|  |    
+
+
+***
+### SELECTED DESIGN:-    
+
+
+
+***
+### **IDENTIFIED LIST OF SUBSYSTEMS:---**     
+
+1. SWITCH ON THE MACHINE
+2. INSERT PAPERS
+3. BASE AND SIDES FORMATION
+4. BAGS DISPENSION
+5. SWITCH OFF THE MACHINE
+
+
+
 
   
 
