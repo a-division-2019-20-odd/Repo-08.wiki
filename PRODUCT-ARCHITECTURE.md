@@ -67,7 +67,7 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 
 ***
 ### SELECTED DESIGN:-    
-![](](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/IMG_20190929_173305.jpg))
+![](](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/IMG_20190929_173305.jpg)
 
 ***
 ### **IDENTIFIED LIST OF SUBSYSTEMS:---**   
