@@ -83,13 +83,16 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 
 ***
 
-**SUB-SYSTEM 1**
+**SUB-SYSTEM 1**     
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SWITCH%20ON-page-001%20(1).jpg)
 
 ***
-**SUB-SYSTEM 2**
+**SUB-SYSTEM 2**     
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/PAPERS%20INPUT-page-001.jpg)
 
 ***
-**SUB-SYSTEM 3**
+**SUB-SYSTEM 3**    
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/BASE%20AND%20SIDES%20FORMATION-page-001.jpg)
 
 ***
 **SUB-SYSTEM 4**
