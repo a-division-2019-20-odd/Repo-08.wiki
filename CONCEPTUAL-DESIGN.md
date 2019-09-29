@@ -42,8 +42,8 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 ### MORPHOLOGICAL CHART
 ***
 
-|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
-|---------|------|------|------|------|
+|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|MEAN 5|
+|---------|------|------|------|------|------|
 |PAPER INPUT|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/robotic%20arm-1.jpg)ROBOTIC ARM|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/hands.jpg)BY HAND|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/conveyer%201.jpg)CONVEYER BELT|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/roller.jpg)ROLLERS|
 |FOLDING| ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/STEEEL.jpg) STEEL RAILINGS | ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/CYLINDERS.jpg) CYLINDERS | ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/PLANKS.jpg) WOODEN PLANKS|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SCALES.jpg)SCALES| (https://github.com/a-division-2019-20-odd/Repo-08/blob/master/robotic%20arm-1.jpg) ROBOTIC ARM |
 |INTERLOCKING| ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/GLUE.jpg)GLUE |![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/THREAD.jpg) THREAD |![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/ADHESIVE.png) ADHESIVES|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/TAPE.jpg) TAPE  |
