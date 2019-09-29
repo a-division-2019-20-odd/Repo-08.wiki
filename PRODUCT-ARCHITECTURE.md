@@ -25,14 +25,14 @@
 ***
 | OBJECTIVES | DESIGN IDEA 1 | DESIGN IDEA 2 | DESIGN IDEA 3 | DESIGN IDEA 4 |
 |------------|---------------|---------------|---------------|---------------|
-|SAFETY| +  |  D | + | ++ |
-|SEMI-AUTOMATIC| -| D | + | ++ |  
+|SAFETY| - |  D | +  | + |
+|SEMI-AUTOMATIC| -| D | - | ++ |  
 |AESTHETIC LOOK| - | D | + | - |
 |PORTABILITY|  - | D | + | ++ |
 |USER-FRIENDLY| + |D | + | ++ | 
-|+SCORE| 11 | 0 | 28 | 44 |
-|-SCORE| 17 | 0 | 0| 6|
-| TOTAL | -6| 0 | 28 | 38 |      
+|+SCORE| 4 | 0 | 21 | 38 |
+|-SCORE| 25 | 0 | 7| 6|
+| TOTAL |-21| 0 | 14 | 32|      
 
 THE BEST CONCEPT SELECTED IS **DESIGN 4**
 
@@ -53,12 +53,12 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 | |AESTHETIC LOOK|0| |
 | |PORTABILITY| 0| |
 | |USER-FRIENDLY|0| 
-|3|SAFETY| 8 | |
+|3|SAFETY| 8 | IT IS COVERED PARTIALLY |
 | |SEMI-AUTOMATIC|7| |
 | |AESTHETIC LOOK|6| |
 | |PORTABILITY|4| |
 | |USER-FRIENDLY|3| 
-|4|SAFETY| 16 | |
+|4|SAFETY| 8 | |
 | |SEMI-AUTOMATIC|14| |
 | |AESTHETIC LOOK|-6| |
 | |PORTABILITY|8| |
