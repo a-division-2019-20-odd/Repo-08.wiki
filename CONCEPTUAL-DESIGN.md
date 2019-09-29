@@ -60,7 +60,7 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 ***
 **DESIGN IDEA 2:-**   
 
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/IMG_20190929_173305.jpg)
+
 ***
 **DESIGN IDEA 3:-**   
 ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/IMG-20190925-WA0017.jpg)
@@ -68,5 +68,5 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 
 ***
 **DESIGN IDEA 4:-**   
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/IMG_20190929_173305.jpg)
 ***
