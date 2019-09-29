@@ -6,7 +6,6 @@
 Design a safe, semi-automatic, portable paper bag making machine built at a minimal cost of 3,000 rupees which looks aesthetically good, which is user-friendly. The machine is completely insulated through plastic and covered completely. The size of the machine is 2 ft X 2 ft X 2 ft and the paper bags must have a flat base, be glued, hold the weight of 100g of groceries in it. The thickness of the paper is 100 GSM and the rate of production of paper bags is 1 paper bag per minute. The dimensions of the paper bags are 15 cm X 15 cm X 15 cm. The machine is controlled wirelessly and there is an alarm for the shortage and presence of raw materials and process completion. The machine accepts the papers of different predefined dimensions one by one. The flat base and sides of the paper bags are formed by folding followed by interlocking. 
 ***    
 
-***
 
 ### BLACK BOX MODEL
 ***
@@ -32,6 +31,9 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 ### FUNCTION TREE
 ***
 ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.2-FINAL-page-001.jpg)
+
+***
+
 ### GLASS BOX MODEL
 ***
 ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.3-FINAL-page-001.jpg)
@@ -57,11 +59,11 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 
 ***
 **DESIGN IDEA 2:-**   
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/imgonline-com-ua-CompressToSize-LG973rGyei9bsU5.jpg)
 
 ***
 **DESIGN IDEA 3:-**   
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/IMG-20190925-WA0017.jpg)
 
 
 ***
