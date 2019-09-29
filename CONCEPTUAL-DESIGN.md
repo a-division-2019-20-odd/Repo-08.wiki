@@ -18,7 +18,7 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 |----|-------------------------|--------------------------|
 | 01 | SWITCHING THE MACHINE ON | ACCEPTS THE INPUT THROUGH MOBILE|
 |    |  | MACHINE STARTS|
-| 02 |  |INDICATES THE PRESENCE OF PAPERS|
+|    |  |INDICATES THE PRESENCE OF PAPERS|
 |    |  | ACCEPT THE PAPERS ONE BY ONE|
 |    |     | PAPERS ARE FOLDED|
 |    |     | PAPER IS INTERLOCKED |
@@ -26,16 +26,15 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 |    ||INDICATION OF PROCESS COMPLETION| 
 |    |     | STORES THE PAPER BAG|
 |    |     | DISPENSES THE PAPER BAG|
-| 03 | SWITCHING THE MACHINE OFF | ACCEPTS THE INPUT THROUGH MOBILE|
+| 02 | SWITCHING THE MACHINE OFF | ACCEPTS THE INPUT THROUGH MOBILE|
 |    |  | MACHINE STOPS|
 ***
 ### FUNCTION TREE
 ***
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.2-REAL-page-001.jpg)
-***
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.2-FINAL-page-001.jpg)
 ### GLASS BOX MODEL
 ***
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.3-REAL-page-001.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.3-FINAL-page-001.jpg)
 ***
 
 
@@ -48,10 +47,24 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 |FOLDING| ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/STEEEL.jpg) STEEL RAILINGS | ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/CYLINDERS.jpg) CYLINDERS | ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/PLANKS.jpg) WOODEN PLANKS|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SCALES.jpg)SCALES| ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/robotic%20arm-1.jpg) ROBOTIC ARM |
 |INTERLOCKING| ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/GLUE.jpg)GLUE |![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/THREAD.jpg) THREAD |![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/ADHESIVE.png) ADHESIVES|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/TAPE.jpg) TAPE  |
 |INDICATION OF PROCESS COMPLETION, PRESENCE AND SHORTAGE OF RAW MATERIALS| ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/ALARM.jpg)ALARM | ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/BUZZER.jpg)BUZZER | ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/LED%20LIGHTS.jpg)LED LIGHTS | ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/IR%20SENSOR.jpg)IR SENSOR | 
-|DISPENSING THE PAPER BAGS| ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/conveyer%202.jpg)CONVEYER BELT | ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/robotic%20arm-2.jpg)ROBOTIC ARM |![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/ROLLER-2.jpg)ROLLERS|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/PUSH.jpg)MECHANICAL PUSH |
+|DISPENSING THE PAPER BAGS| ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/conveyer%202.jpg)CONVEYER BELT | ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/robotic%20arm-2.jpg)ROBOTIC ARM |![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/ROLLER-2.jpg)ROLLERS|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/PUSH.jpg)MECHANICAL PUSH |    
+
+***
+
+**DESIGN IDEA 1:-**   
 
 
 
+***
+**DESIGN IDEA 2:-**   
 
 
-                      
+***
+**DESIGN IDEA 3:-**   
+
+
+
+***
+**DESIGN IDEA 4:-**   
+
+***
