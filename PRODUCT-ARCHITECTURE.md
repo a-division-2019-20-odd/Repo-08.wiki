@@ -82,9 +82,6 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 5. SWITCH OFF THE MACHINE      
 
 ***
-| s.no | objectives |
-|------|------------|
-| 01   | automatic |
 
 
 
