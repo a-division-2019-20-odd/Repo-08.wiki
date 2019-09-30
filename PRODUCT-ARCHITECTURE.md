@@ -96,9 +96,11 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 
 ***
 **SUB-SYSTEM 4**
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/BAGS%20DISPENSION-page-001.jpg)
 
 ***
 **SUB-SYSTEM 5**
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SWITCH%20OFF-page-001.jpg)
 
 ***
 
