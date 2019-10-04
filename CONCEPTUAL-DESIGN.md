@@ -19,9 +19,9 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 |    |  | MACHINE STARTS|
 |    |  |INDICATES THE PRESENCE OF PAPERS|
 |    |  | ACCEPT THE PAPERS ONE BY ONE|
-|    |     | PAPERS ARE FOLDED|
-|    |     | PAPER IS INTERLOCKED |
-|    |     | PAPER IS GLUED TOGETHER|
+|    |     | FOLDS THE PAPER|
+|    |     | INTERLOCKS THE PAPER|
+|    |     | GLUES THE PAPER TOGETHER|
 |    ||INDICATION OF PROCESS COMPLETION| 
 |    |     | STORES THE PAPER BAG|
 |    |     | DISPENSES THE PAPER BAG|
@@ -45,28 +45,13 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 
 |FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|MEAN 5|
 |---------|------|------|------|------|------|
-|PAPER INPUT|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/robotic%20arm-1.jpg)ROBOTIC ARM|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/hands.jpg)BY HAND|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/conveyer%201.jpg)CONVEYER BELT|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/roller.jpg)ROLLERS|
-|FOLDING| ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/STEEEL.jpg) STEEL RAILINGS | ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/CYLINDERS.jpg) CYLINDERS | ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/PLANKS.jpg) WOODEN PLANKS|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SCALES.jpg)SCALES| ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/robotic%20arm-1.jpg) ROBOTIC ARM |
+|PAPER INPUT||![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/hands.jpg)BY HAND|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/conveyer%201.jpg)CONVEYER BELT|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/roller.jpg)ROLLERS|
+|FOLDING| ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/STEEEL.jpg) STEEL RAILINGS | ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/CYLINDERS.jpg) CYLINDERS | ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/PLANKS.jpg) WOODEN PLANKS|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SCALES.jpg)SCALES|  |
 |INTERLOCKING| ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/GLUE.jpg)GLUE |![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/THREAD.jpg) THREAD |![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/ADHESIVE.png) ADHESIVES|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/TAPE.jpg) TAPE  |
 |INDICATION OF PROCESS COMPLETION, PRESENCE AND SHORTAGE OF RAW MATERIALS| ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/ALARM.jpg)ALARM | ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/BUZZER.jpg)BUZZER | ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/LED%20LIGHTS.jpg)LED LIGHTS | ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/IR%20SENSOR.jpg)IR SENSOR | 
-|DISPENSING THE PAPER BAGS| ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/conveyer%202.jpg)CONVEYER BELT | ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/robotic%20arm-2.jpg)ROBOTIC ARM |![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/ROLLER-2.jpg)ROLLERS|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/PUSH.jpg)MECHANICAL PUSH |    
+|DISPENSING THE PAPER BAGS| ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/conveyer%202.jpg)CONVEYER BELT | |![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/ROLLER-2.jpg)ROLLERS|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/PUSH.jpg)MECHANICAL PUSH |    
 
 ***
 
 **DESIGN IDEA 1:-**   
 
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/IMG-20190929-WA0107.jpg)
-
-***
-**DESIGN IDEA 2:-**   
-
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/imgonline-com-ua-CompressToSize-LG973rGyei9bsU5.jpg)
-***
-**DESIGN IDEA 3:-**   
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/IMG-20190925-WA0017.jpg)
-
-
-***
-**DESIGN IDEA 4:-**   
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/IMG_20190929_173305.jpg)
-***
