@@ -68,6 +68,7 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 ***
 ### SELECTED DESIGN:-    
 
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/WhatsApp%20Image%202019-10-02%20at%2023.16.34.jpeg)
 ***
 ### **IDENTIFIED LIST OF SUBSYSTEMS:---**   
 
