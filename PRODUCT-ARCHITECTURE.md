@@ -79,7 +79,18 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 2. INSERT PAPERS    
 3. BASE AND SIDES FORMATION      
 4. BAGS DISPENSION    
-5. SWITCH OFF THE MACHINE      
+5. SWITCH OFF THE MACHINE  
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15. 
+ 
 
 ***
 
@@ -103,6 +114,38 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SWITCH%20OFF-page-001.jpg)
 
 ***
+**SUB-SYSTEM 6**
+
+
+***
+**SUB-SYSTEM 7**
+
+***
+**SUB-SYSTEM 8**
+
+***
+**SUB-SYSTEM 9**
+
+***
+**SUB-SYSTEM 10**
+
+***
+**SUB-SYSTEM 11**
+
+***
+**SUB-SYSTEM 12**
+
+***
+**SUB-SYSTEM 13**
+
+***
+**SUB-SYSTEM 14**
+
+***
+**SUB-SYSTEM 15**
+
+***
+
 
 ### SYSTEM INTERACTIONS TABLE     
 
