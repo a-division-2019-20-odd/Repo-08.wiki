@@ -115,35 +115,34 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 
 ***
 **SUB-SYSTEM 6**
-
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SUB-F1-page-001.jpg)
 ***
 **SUB-SYSTEM 7**
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SUB-F2-page-001.jpg)
 ***
 **SUB-SYSTEM 8**
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SUB-F3-page-001.jpg)
 ***
 **SUB-SYSTEM 9**
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SUB-F4-page-001.jpg)
 ***
 **SUB-SYSTEM 10**
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SUB-F5-page-001.jpg)
 ***
 **SUB-SYSTEM 11**
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SUB-F6-page-001.jpg)
 ***
 **SUB-SYSTEM 12**
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SUB-F7-page-001.jpg)
 ***
 **SUB-SYSTEM 13**
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SUB-F8-page-001.jpg)
 ***
 **SUB-SYSTEM 14**
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SUB-F9-page-001.jpg)
 ***
 **SUB-SYSTEM 15**
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SUB-F10-page-001.jpg)
 ***
 
 
