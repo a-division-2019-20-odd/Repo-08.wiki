@@ -325,251 +325,253 @@ V**SUB-SYSTEM 2 vs SUB-SYSTEM 5:-**
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | YES |
+| MATERIAL | YES |
+| DATA | NO |
+| SPATIAL | YES |
 
 **SUB-SYSTEM 3 vs SUB-SYSTEM 5:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | YES |
+| MATERIAL | YES |
+| DATA | NO |
+| SPATIAL |YES  |
 
 **SUB-SYSTEM 3 vs SUB-SYSTEM 6:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | YES |
+| MATERIAL |YES  |
+| DATA | NO |
+| SPATIAL | YES |
 
 **SUB-SYSTEM 3 vs SUB-SYSTEM 7:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | YES |
+| MATERIAL | YES |
+| DATA | NO |
+| SPATIAL | YES |
 
 **SUB-SYSTEM 3 vs SUB-SYSTEM 8:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | YES |
+| MATERIAL | YES |
+| DATA | NO |
+| SPATIAL |YES  |
 
 **SUB-SYSTEM 3 vs SUB-SYSTEM 9:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  |NO  |
+| MATERIAL | NO |
+| DATA | NO |
+| SPATIAL | NO |
 
 **SUB-SYSTEM 3 vs SUB-SYSTEM 10:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | YES |
+| MATERIAL | NO |
+| DATA | NO |
+| SPATIAL | NO |
 
 **SUB-SYSTEM 4 vs SUB-SYSTEM 5:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | YES |
+| MATERIAL | YES |
+| DATA | NO |
+| SPATIAL | YES |
 
 **SUB-SYSTEM 4 vs SUB-SYSTEM 6:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | YES |
+| MATERIAL | YES |
+| DATA | NO |
+| SPATIAL | YES |
 
 **SUB-SYSTEM 4 vs SUB-SYSTEM 7:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | YES |
+| MATERIAL | YES |
+| DATA | NO |
+| SPATIAL | YES |
 
 **SUB-SYSTEM 4 vs SUB-SYSTEM 8:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  |  YES|
+| MATERIAL |YES  |
+| DATA | NO |
+| SPATIAL |YES  |
 
 **SUB-SYSTEM 4 vs SUB-SYSTEM 9:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | NO |
+| MATERIAL | NO |
+| DATA | NO |
+| SPATIAL | NO |
 
 **SUB-SYSTEM 4 vs SUB-SYSTEM 10:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | YES |
+| MATERIAL | YES |
+| DATA | NO |
+| SPATIAL | NO |
 
 **SUB-SYSTEM 5 vs SUB-SYSTEM 6:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | YES |
+| MATERIAL | YES |
+| DATA | NO |
+| SPATIAL |YES  |
 
 **SUB-SYSTEM 5 vs SUB-SYSTEM 7:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | YES |
+| MATERIAL | YES |
+| DATA |NO  |
+| SPATIAL | YES |
 
 **SUB-SYSTEM 5 vs SUB-SYSTEM 8:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | YES |
+| MATERIAL | YES |
+| DATA |NO  |
+| SPATIAL | YES |
 
 **SUB-SYSTEM 5 vs SUB-SYSTEM 9:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | NO |
+| MATERIAL |NO  |
+| DATA |  NO|
+| SPATIAL |NO  |
 
 **SUB-SYSTEM 5 vs SUB-SYSTEM 10:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | YES |
+| MATERIAL | NO |
+| DATA | NO |
+| SPATIAL | NO |
 
 **SUB-SYSTEM 6 vs SUB-SYSTEM 7:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | YES |
+| MATERIAL | YES |
+| DATA | NO |
+| SPATIAL | YES |
 
 **SUB-SYSTEM 6 vs SUB-SYSTEM 8:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | YES |
+| MATERIAL | YES |
+| DATA | NO |
+| SPATIAL | YES |
 
 **SUB-SYSTEM 6 vs SUB-SYSTEM 9:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | NO |
+| MATERIAL | NO  |
+| DATA | NO |
+| SPATIAL | NO |
 
 **SUB-SYSTEM 6 vs SUB-SYSTEM 10:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | YES |
+| MATERIAL | NO |
+| DATA | NO |
+| SPATIAL | NO |
 
 **SUB-SYSTEM 7 vs SUB-SYSTEM 8:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | YES |
+| MATERIAL | YES |
+| DATA | NO |
+| SPATIAL |NO  |
 
 **SUB-SYSTEM 7 vs SUB-SYSTEM 9:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | NO |
+| MATERIAL | NO |
+| DATA | NO |
+| SPATIAL | NO |
 
 **SUB-SYSTEM 7 vs SUB-SYSTEM 10:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | YES |
+| MATERIAL | NO |
+| DATA | NO |
+| SPATIAL | NO |
 
 **SUB-SYSTEM 8 vs SUB-SYSTEM 9:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | NO |
+| MATERIAL | NO |
+| DATA | NO  |
+| SPATIAL | NO |
 
 **SUB-SYSTEM 8 vs SUB-SYSTEM 10:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | YES |
+| MATERIAL | NO |
+| DATA | NO |
+| SPATIAL |NO  |
 
 **SUB-SYSTEM 9 vs SUB-SYSTEM 10:-**   
 
 |INTERACTIONS|PRESENCE(YES) OR ABSENCE(NO)|
 |------------|----------------------------|
-| ENERGY  |  |
-| MATERIAL |  |
-| DATA |  |
-| SPATIAL |  |
+| ENERGY  | NO |
+| MATERIAL | NO |
+| DATA | YES |
+| SPATIAL | NO |
 
+
+***
