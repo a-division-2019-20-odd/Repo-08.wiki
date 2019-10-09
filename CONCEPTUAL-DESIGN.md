@@ -3,7 +3,7 @@
 
 > # **PROBLEM DEFINITION VERSION 1.3:** 
 ***
-Design a safe, semi-automatic, portable paper bag making machine built at a minimal cost of 3,000 rupees which looks aesthetically good, which is user-friendly. The machine is completely insulated through plastic and covered completely. The size of the machine is 2 ft X 2 ft X 2 ft and the paper bags must have a flat base, be glued, hold the weight of 100g of groceries in it. The thickness of the paper is 100 GSM and the rate of production of paper bags is 1 paper bag per minute. The dimensions of the paper bags are 15 cm X 15 cm X 15 cm. The machine is controlled wirelessly and there is an alarm for the shortage and presence of raw materials and process completion. The machine accepts the papers of different predefined dimensions one by one. The flat base and sides of the paper bags are formed by folding followed by interlocking. 
+Design a safe, semi-automatic, portable paper bag making machine built at a minimal cost of 3,000 rupees which looks aesthetically good, which is user-friendly. The machine is completely insulated through plastic and covered completely. The size of the machine is 2 ft X 2 ft X 2 ft and the paper bags must have a flat base, be glued, hold the weight of 100g of groceries in it. The thickness of the paper is 100 GSM and the rate of production of paper bags is 1 paper bag per minute. The dimensions of the paper bags are 21 cm X 21 cm X 21 cm. The machine is controlled wirelessly and there is an alarm for the shortage and presence of raw materials and process completion. The machine accepts the papers of different predefined dimensions one by one. The flat base and sides of the paper bags are formed by folding followed by interlocking. 
 ***    
 
 
@@ -43,8 +43,8 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 ### MORPHOLOGICAL CHART
 ***
 
-|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|MEAN 5|
-|---------|------|------|------|------|------|
+|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
+|---------|------|------|------|------|
 |PAPER INPUT||![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/hands.jpg)BY HAND|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/conveyer%201.jpg)CONVEYER BELT|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/roller.jpg)ROLLERS|
 |FOLDING| ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/STEEEL.jpg) STEEL RAILINGS | ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/CYLINDERS.jpg) CYLINDERS | ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/PLANKS.jpg) WOODEN PLANKS|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SCALES.jpg)SCALES|  |
 |INTERLOCKING| ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/GLUE.jpg)GLUE |![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/THREAD.jpg) THREAD |![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/ADHESIVE.png) ADHESIVES|![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/TAPE.jpg) TAPE  |
@@ -54,4 +54,27 @@ Design a safe, semi-automatic, portable paper bag making machine built at a mini
 ***
 
 **DESIGN IDEA 1:-**   
+
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/WhatsApp%20Image%202019-10-09%20at%2008.59.19-vishal.jpeg)
+
+***
+**DESIGN IDEA 2:-**  
+
+
+
+***
+**DESIGN IDEA 3:-**
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/WhatsApp%20Image%202019-10-02%20at%2023.04.53-prithvi.jpeg)
+
+***
+**DESIGN IDEA 4:-**
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/WhatsApp%20Image%202019-10-02%20at%2023.16.34.jpeg)
+
+***
+  
+  
+
+
+
+
 
