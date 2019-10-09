@@ -148,7 +148,9 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 ### FUNCTION TREE vs COMPONENT HIERARCHY
 
 ***
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.2-CORRECTED-page-001.jpg)     
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.2-CORRECTED-page-001.jpg) 
+    
+**COMPONENT HIERARCHY**      
 
 |FUNCTIONS|COMPONENTS NEEDED|
 |---------|-----------------|
