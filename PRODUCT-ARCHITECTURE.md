@@ -121,7 +121,8 @@ SUB-SYSTEM 4( DISPENSION )
 | DATA |NO |
 | SPATIAL | NO|
 
-**S1 vs S3**   
+**S1 vs S3**        
+
 | INTERACTIONS | PRESENCE ( YES ) OR ABSENCE ( NO ) |
 |--------------|------------------------------------|
 | ENERGY|YES |
@@ -129,7 +130,8 @@ SUB-SYSTEM 4( DISPENSION )
 | DATA | NO|
 | SPATIAL | NO|
 
-**S1 vs S4**   
+**S1 vs S4**       
+ 
 | INTERACTIONS | PRESENCE ( YES ) OR ABSENCE ( NO ) |
 |--------------|------------------------------------|
 | ENERGY|YES |
@@ -137,7 +139,8 @@ SUB-SYSTEM 4( DISPENSION )
 | DATA | NO|
 | SPATIAL | NO|
 
-**S2 vs S3**   
+**S2 vs S3**       
+ 
 | INTERACTIONS | PRESENCE ( YES ) OR ABSENCE ( NO ) |
 |--------------|------------------------------------|
 | ENERGY|YES |
@@ -145,7 +148,8 @@ SUB-SYSTEM 4( DISPENSION )
 | DATA |NO |
 | SPATIAL | YES|
 
-**S2 vs S4**   
+**S2 vs S4**      
+ 
 | INTERACTIONS | PRESENCE ( YES ) OR ABSENCE ( NO ) |
 |--------------|------------------------------------|
 | ENERGY| YES |
@@ -153,7 +157,8 @@ SUB-SYSTEM 4( DISPENSION )
 | DATA | NO|
 | SPATIAL | NO|
 
-**S3 vs S4**   
+**S3 vs S4**      
+  
 | INTERACTIONS | PRESENCE ( YES ) OR ABSENCE ( NO ) |
 |--------------|------------------------------------|
 | ENERGY|YES |
