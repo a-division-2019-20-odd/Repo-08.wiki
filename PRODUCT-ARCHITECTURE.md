@@ -72,6 +72,26 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 ***
 ### **IDENTIFIED LIST OF SUBSYSTEMS:---**   
 
+1.INSERTION      
+2.BASE FORMATION       
+3.SIDES FORMATION      
+4.DISPENSION     
+
+SUB-SYSTEM 1( INSERTION )    
+
+
+
+SUB-SYSTEM 2( BASE FORMATION )  
+
+
+
+SUB-SYSTEM 3( SIDES FORMATION )  
+
+
+
+SUB-SYSTEM 4( DISPENSION )  
+
+
 
 
 ### FUNCTION TREE vs COMPONENT HIERARCHY
@@ -93,5 +113,53 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 ### SYSTEM INTERACTIONS TABLE     
 
 ***
+**S1 vs S2**   
+| INTERACTIONS | PRESENCE ( YES ) OR ABSENCE ( NO ) |
+|--------------|------------------------------------|
+| ENERGY| YES|
+| MATERIAL | YES|
+| DATA |NO |
+| SPATIAL | NO|
+
+**S1 vs S3**   
+| INTERACTIONS | PRESENCE ( YES ) OR ABSENCE ( NO ) |
+|--------------|------------------------------------|
+| ENERGY|YES |
+| MATERIAL | YES|
+| DATA | NO|
+| SPATIAL | NO|
+
+**S1 vs S4**   
+| INTERACTIONS | PRESENCE ( YES ) OR ABSENCE ( NO ) |
+|--------------|------------------------------------|
+| ENERGY|YES |
+| MATERIAL | YES|
+| DATA | NO|
+| SPATIAL | NO|
+
+**S2 vs S3**   
+| INTERACTIONS | PRESENCE ( YES ) OR ABSENCE ( NO ) |
+|--------------|------------------------------------|
+| ENERGY|YES |
+| MATERIAL | YES|
+| DATA |NO |
+| SPATIAL | YES|
+
+**S2 vs S4**   
+| INTERACTIONS | PRESENCE ( YES ) OR ABSENCE ( NO ) |
+|--------------|------------------------------------|
+| ENERGY| YES |
+| MATERIAL | YES|
+| DATA | NO|
+| SPATIAL | NO|
+
+**S3 vs S4**   
+| INTERACTIONS | PRESENCE ( YES ) OR ABSENCE ( NO ) |
+|--------------|------------------------------------|
+| ENERGY|YES |
+| MATERIAL | YES|
+| DATA | NO|
+| SPATIAL |YES |
+
 
 ***
