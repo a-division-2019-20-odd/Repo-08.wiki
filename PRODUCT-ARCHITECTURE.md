@@ -73,25 +73,27 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 ### **IDENTIFIED LIST OF SUBSYSTEMS:---**   
 
 1.INSERTION      
-2.BASE FORMATION       
-3.SIDES FORMATION      
+2.SIDES FORMATION       
+3.BASE FORMATION      
 4.DISPENSION     
 
 SUB-SYSTEM 1( INSERTION )    
 
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/S1-page-001.jpg)
 
+SUB-SYSTEM 2( SIDES FORMATION )  
 
-SUB-SYSTEM 2( BASE FORMATION )  
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/S2-page-001.jpg)
 
+SUB-SYSTEM 3( BASE FORMATION )  
 
-
-SUB-SYSTEM 3( SIDES FORMATION )  
-
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/S3-page-001.jpg)
 
 SUB-SYSTEM 4( DISPENSION )  
 
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/S4-page-001.jpg)
 
+***
 
 
 ### FUNCTION TREE vs COMPONENT HIERARCHY
