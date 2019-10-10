@@ -1,4 +1,4 @@
-**IDENTIFIED AND PRIORITISED OBJECTIVES:-**    
+## **IDENTIFIED AND PRIORITISED OBJECTIVES:-**    
 
 1.SAFETY    
 2.SEMI-AUTOMATIC     
@@ -9,7 +9,7 @@
 
 ***
 
-### ASSIGNMENT OF WEIGHTAGE FOR THE STATED OBJECTIVES
+# ASSIGNMENT OF WEIGHTAGE FOR THE STATED OBJECTIVES
 ***
 | S.NO |   OBJECTIVES    |    WEIGHTAGE    |
 |------|-----------------|-----------------|
@@ -21,7 +21,7 @@
 
 ***
 
-### PUGH CHART
+# PUGH CHART
 ***
 | OBJECTIVES | DESIGN IDEA 1 | DESIGN IDEA 2 | DESIGN IDEA 3 | DESIGN IDEA 4 |
 |------------|---------------|---------------|---------------|---------------|
@@ -38,7 +38,7 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 
 ***
 
-### **JUSTIFICATIONS**:- 
+# **JUSTIFICATIONS**:- 
 
 ***
 |DESIGN IDEA NO.| OBJECTIVE | SCORE GIVEN| JUSTIFICATION|
@@ -70,33 +70,31 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 
 ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/WhatsApp%20Image%202019-10-02%20at%2023.16.34.jpeg)
 ***
-### **IDENTIFIED LIST OF SUBSYSTEMS:---**   
+# **IDENTIFIED LIST OF SUBSYSTEMS:---**   
 
 1.INSERTION      
 2.SIDES FORMATION       
 3.BASE FORMATION      
 4.DISPENSION     
 
-SUB-SYSTEM 1( INSERTION )    
+### SUB-SYSTEM 1( INSERTION )    
 
 ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/S1-page-001.jpg)
 
-SUB-SYSTEM 2( SIDES FORMATION )  
+### SUB-SYSTEM 2( SIDES FORMATION )  
 
 ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/S2-page-001.jpg)
 
-SUB-SYSTEM 3( BASE FORMATION )  
+### SUB-SYSTEM 3( BASE FORMATION )  
 
 ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/S3-page-001.jpg)
 
-SUB-SYSTEM 4( DISPENSION )  
+### SUB-SYSTEM 4( DISPENSION )  
 
 ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/S4-page-001.jpg)
 
 ***
-
-
-### FUNCTION TREE vs COMPONENT HIERARCHY
+# FUNCTION TREE vs COMPONENT HIERARCHY
 
 ***
 ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.2-CORRECTED-page-001.jpg) 
@@ -112,7 +110,7 @@ SUB-SYSTEM 4( DISPENSION )
 |SWITCH OFF THE MACHINE|BLUETOOTH OPERATED ARDUINO BOARD|
 ***
 
-### SYSTEM INTERACTIONS TABLE     
+# SYSTEM INTERACTIONS TABLE     
 
 ***
 **S1 vs S2**         
