@@ -113,7 +113,8 @@ SUB-SYSTEM 4( DISPENSION )
 ### SYSTEM INTERACTIONS TABLE     
 
 ***
-**S1 vs S2**   
+**S1 vs S2**         
+
 | INTERACTIONS | PRESENCE ( YES ) OR ABSENCE ( NO ) |
 |--------------|------------------------------------|
 | ENERGY| YES|
