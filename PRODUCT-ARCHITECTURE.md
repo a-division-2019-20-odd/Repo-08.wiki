@@ -134,7 +134,7 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 | DATA |NO |
 | SPATIAL | NO|
 
-**S1 vs S3**        
+**INSERTION vs BASE FORMATION**        
 
 | INTERACTIONS | PRESENCE ( YES ) OR ABSENCE ( NO ) |
 |--------------|------------------------------------|
@@ -143,7 +143,7 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 | DATA | NO|
 | SPATIAL | NO|
 
-**S1 vs S4**       
+**INSERTION vs DISPENSION**       
  
 | INTERACTIONS | PRESENCE ( YES ) OR ABSENCE ( NO ) |
 |--------------|------------------------------------|
@@ -152,7 +152,7 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 | DATA | NO|
 | SPATIAL | NO|
 
-**S2 vs S3**       
+**SIDES FORMATION vs BASE FORMATION**       
  
 | INTERACTIONS | PRESENCE ( YES ) OR ABSENCE ( NO ) |
 |--------------|------------------------------------|
@@ -161,7 +161,7 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 | DATA |NO |
 | SPATIAL | YES|
 
-**S2 vs S4**      
+**SIDES FORMATION vs DISPENSION**      
  
 | INTERACTIONS | PRESENCE ( YES ) OR ABSENCE ( NO ) |
 |--------------|------------------------------------|
@@ -170,7 +170,7 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 | DATA | NO|
 | SPATIAL | NO|
 
-**S3 vs S4**      
+**BASE FORMATION vs DISPENSION**      
   
 | INTERACTIONS | PRESENCE ( YES ) OR ABSENCE ( NO ) |
 |--------------|------------------------------------|
