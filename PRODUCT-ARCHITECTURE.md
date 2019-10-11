@@ -82,34 +82,34 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 
 ### SUB-SYSTEM 1( INSERTION )    
 
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/S1-page-001.jpg)
+
 
 ***
 
 
 ### SUB-SYSTEM 2( SIDES FORMATION )  
 
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/S2-page-001.jpg)
+
 
 ***
 
 
 ### SUB-SYSTEM 3( BASE FORMATION )  
 
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/S3-page-001.jpg)
+
 
 ***
 
 
 ### SUB-SYSTEM 4( DISPENSION )  
 
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/S4-page-001.jpg)
+
 
 ***
 # FUNCTION TREE vs COMPONENT HIERARCHY
 
 ***
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/REVIEW%202.2-CORRECTED-page-001.jpg) 
+
     
 **COMPONENT HIERARCHY**      
 
@@ -125,7 +125,7 @@ THE BEST CONCEPT SELECTED IS **DESIGN 4**
 # SYSTEM INTERACTIONS TABLE     
 
 ***
-**S1 vs S2**         
+**INSERTION vs SIDES FORMATION**         
 
 | INTERACTIONS | PRESENCE ( YES ) OR ABSENCE ( NO ) |
 |--------------|------------------------------------|
