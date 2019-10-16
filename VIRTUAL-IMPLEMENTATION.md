@@ -16,7 +16,7 @@
 |8|IR SENSORS|---|SENSING|2|---|100|
 |9|PAPER|PAPER|MAIN INGREDIENT|2 KG|---|100|
 |10|STEPPER MOTOR|---|---|1|---|100|
-|11|ULN 2003 DRIVER|---|---|1---|100|
+|11|ULN 2003 DRIVER|---|---|1|---|100|
 | TOTAL |  |   |  |  |   |4800|
 ***
 
