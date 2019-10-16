@@ -25,19 +25,19 @@
   
 
 **INSERTION:-**
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/PAPER%20INSERTION-page-001.jpg)
 
 ***
 **SIDES FORMATION:-**
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SIDE%20FORMATION-page-001.jpg)
 
 ***
 **BASE FORMATION:-**
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/BASE%20FORMATION-page-001.jpg)
 
 ***
 **DISPENSION:-**
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/DISPERSION-page-001.jpg)
 
 ***
 **COMPLETE SYSTEM:-**
