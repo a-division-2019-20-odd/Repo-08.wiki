@@ -1,4 +1,4 @@
-# BILLING ODF MATERIALS   
+# BILLING OFF MATERIALS   
 
 ***
 
@@ -41,7 +41,7 @@
 
 ***
 **COMPLETE SYSTEM:-**
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/FLOWCHART-page-001.jpg)![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/FLOWCHART-page-002.jpg)![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/FLOWCHART-page-003.jpg)![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/FLOWCHART-page-004.jpg)
 
 ***
 # MOTOR AND BATTERY SIZING:-
