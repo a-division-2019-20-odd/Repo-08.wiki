@@ -1,3 +1,32 @@
+# CIRCUIT DIAGRAMS:-
+
+***
+**INSERTION:-**
+
+***
+
+
+**SIDE FORMATION:-**
+
+***
+
+**BASE FORMATION:-**
+
+***
+
+
+**DISPENSION:-**
+
+***
+
+**GLUE MECHANISM:-**
+
+***
+
+**COMPLETE SYSTEM:-**
+
+***
+
 # BILLING OFF MATERIALS   
 
 ***
@@ -13,11 +42,11 @@
 |5|WOODEN PIECES|WOOD|FOR CONVEYOR BELTS|12|---|200|
 |6| GLUE BOTTLE|----|GLUEING|4|---|80|
 |7|WOODEN PLANKS|WOOD|FOR FOLDING|3|---|100|
-|8|IR SENSORS|---|SENSING|2|---|100|
+|8|IR SENSORS|---|SENSING|3|---|150|
 |9|PAPER|PAPER|MAIN INGREDIENT|2 KG|---|100|
 |10|STEPPER MOTOR|---|---|1|---|100|
 |11|ULN 2003 DRIVER|---|---|1|---|100|
-| TOTAL |  |   |  |  |   |4800|
+| TOTAL |  |   |  |  |   |4850|
 ***
 
 # FLOWCHART   
@@ -40,8 +69,12 @@
 ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/DISPERSION-page-001.jpg)
 
 ***
+**GLUE MECHANISM:-**
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/GLUE%20MECHANISM-page-001.jpg)
+
 **COMPLETE SYSTEM:-**
 ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/FLOWCHART-page-001.jpg)![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/FLOWCHART-page-002.jpg)![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/FLOWCHART-page-003.jpg)![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/FLOWCHART-page-004.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/GLUE%20MECHANISM-page-001.jpg)
 
 ***
 # MOTOR AND BATTERY SIZING:-
