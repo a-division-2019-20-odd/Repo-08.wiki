@@ -115,7 +115,7 @@
 
 ***
 **COMPLETE SYSTEM:-**
-
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/complete%20system.jpg)
 ***
 
 # MOTOR AND BATTERY SIZING:-
