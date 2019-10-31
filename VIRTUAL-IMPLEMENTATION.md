@@ -96,6 +96,28 @@
 **COMPLETE SYSTEM:-**
 
 ***
+**3D MODELLING:-**
+
+***
+**INSERTION:-**
+
+
+***
+**SIDE FORMATION:-**
+
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/side%20formation.jpg)
+
+***
+**BASE FORMATION:-**
+
+***
+**DISPERSION:-**
+
+***
+**COMPLETE SYSTEM:-**
+
+***
+
 # MOTOR AND BATTERY SIZING:-
 
 
