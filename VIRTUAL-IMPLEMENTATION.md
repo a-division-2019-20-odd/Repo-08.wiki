@@ -88,8 +88,8 @@
 ***
 **SIDES FORMATION:-**
 
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/VIJAY-1-page-001.jpg)
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/VIJAY-1-page-002.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SIDE-FORM-page-001.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SIDE-FORM-page-002.jpg)
 
 ***
 **BASE FORMATION:-**
@@ -102,6 +102,8 @@
 
 **COMPLETE SYSTEM:-**
 
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/COMP-SYSTEM-page-001.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/COMP-SYSTEM-page-002.jpg)
 ***
 # 3D MODELLING:-
 
@@ -125,7 +127,4 @@
 ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/complete%20system.jpg)
 ***
 
-# MOTOR AND BATTERY SIZING:-
 
-
-***
