@@ -26,11 +26,11 @@
 ***
 
 **COMPLETE SYSTEM:-**
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/VIJAY%20ANGADI-cropped-page-001.jpg)
 
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/IMG-20191031-WA0050.jpg)
 ***
 
-# BILLING OFF MATERIALS   
+# BILL OF MATERIALS   
 
 ***
 
@@ -111,14 +111,13 @@
   
 
 **INSERTION:-**
+
 ![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/FLOWCHART.PNG)
 
 
 ***
 **SIDES FORMATION:-**
-
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SIDE-FORM-page-001.jpg)
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/SIDE-FORM-page-002.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/VIJAY-1-SIDE%20FORMATION-page-001.jpg)
 
 ***
 **BASE FORMATION:-**
@@ -132,10 +131,10 @@
 
 
 **COMPLETE SYSTEM:-**
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/VIJAY-1.1-page-001.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/VIJAY-1.1-page-002.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/VIJAY-1.1-page-003.jpg)
 
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/COMP-SYSTEM-page-001.jpg)
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/COMP-SYSTEM-page-002.jpg)
-***
 # 3D MODELLING:-
 
 ***
