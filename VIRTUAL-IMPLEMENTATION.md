@@ -149,7 +149,7 @@
 ***
 **BASE FORMATION:-**
 
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/3d%20model.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/pruthvi3.JPG)
 
 ***
 **DISPERSION:-**
