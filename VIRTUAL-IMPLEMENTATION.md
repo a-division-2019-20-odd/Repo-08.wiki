@@ -12,7 +12,7 @@
 ***
 **INSERTION:-**
 
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/stepper%20motor%20crkt%20dgrm.PNG)
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/20191112_220132.jpg)
 
 
 ***
