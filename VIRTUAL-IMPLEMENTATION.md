@@ -186,4 +186,6 @@
 # MOTOR AND BATTERY SIZING
 
 
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/IMG-20191113-WA0010.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/IMG-20191113-WA0024.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/IMG-20191113-WA0025.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/IMG-20191113-WA0026.jpg)
