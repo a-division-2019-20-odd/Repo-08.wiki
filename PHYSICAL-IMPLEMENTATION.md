@@ -15,8 +15,14 @@
 
 ***
   
-* **INTERACTION ASPECT DETAILS**     
+* **INTERACTION ASPECT DETAILS**        
 
+| INTERACTIONS | PRESENCE ( YES ) OR ABSENCE ( NO ) |
+|--------------|------------------------------------|
+| ENERGY|YES |
+| MATERIAL | YES|
+| DATA | NO|
+| SPATIAL |NO |
 ***
 
 * **PROGRAM**   
@@ -79,6 +85,12 @@ void loop()
 
 * **INTERACTION ASPECT DETAILS**
 
+| INTERACTIONS | PRESENCE ( YES ) OR ABSENCE ( NO ) |
+|--------------|------------------------------------|
+| ENERGY|YES |
+| MATERIAL | YES|
+| DATA | NO|
+| SPATIAL |YES |
 ***
 * **PROGRAM**
 
@@ -125,10 +137,43 @@ void loop()
 
 * **INTERACTION ASPECT DETAILS**
 
+| INTERACTIONS | PRESENCE ( YES ) OR ABSENCE ( NO ) |
+|--------------|------------------------------------|
+| ENERGY|YES |
+| MATERIAL | YES|
+| DATA | NO|
+| SPATIAL |YES |
 ***
 
 * **PROGRAM**
 
+void setup()          
+{                      
+  pinMode(9,OUTPUT);                  
+  pinMode(10,OUTPUT);       
+  pinMode(2,INPUT);       
+  Serial.begin(9600);                         
+}                          
+void loop()                
+{                                 
+    digitalWrite(9,HIGH);                
+    digitalWrite(10,LOW);                
+    delay(2500);              
+    digitalWrite(10,HIGH);                  
+    digitalWrite(9,LOW);               
+    delay(2500);                 
+    digitalWrite(9,LOW);              
+    digitalWrite(10,LOW);
+int var=digitalRead(2);      
+    if(var==1)            
+    {                        
+      Serial.println(var);                 
+    }            
+    else if(var==0)            
+    {                   
+      Serial.println(var);               
+    }                         
+}                             
 ***
 
 * **BUILT SUB-SYSTEM IMAGE**
