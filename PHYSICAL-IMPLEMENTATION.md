@@ -13,6 +13,7 @@
 
 * **FABRICATION PLAN**   
 
+
 ***
   
 * **INTERACTION ASPECT DETAILS**        
@@ -51,6 +52,7 @@ void loop()
 ***
 
 * **FUNCTIONALITY TEST REPORT**      
+
 
 ***
 
@@ -93,10 +95,39 @@ void loop()
 | SPATIAL |YES |
 ***
 * **PROGRAM**
-
+void setup()           
+{                    
+  pinMode(5,OUTPUT);             
+  pinMode(6,OUTPUT);               
+  pinMode(7,OUTPUT);                
+  pinMode(8,OUTPUT);             
+  pinMode(1,INPUT);           
+  Serial.begin(9600);               
+}                        
+               
+void loop()             
+{                              
+    digitalWrite(5,HIGH);              
+    digitalWrite(6,LOW);              
+    delay(1000);            
+    digitalWrite(5,LOW);           
+    digitalWrite(6,HIGH);             
+    delay(1000);           
+    digitalWrite(5,LOW);         
+    digitalWrite(6,LOW);           
+    digitalWrite(7,HIGH);               
+    digitalWrite(8,LOW);          
+    delay(1000);          
+    digitalWrite(7,LOW);          
+    digitalWrite(8,HIGH);          
+    delay(1000);           
+    digitalWrite(7,LOW);              
+    digitalWrite(8,LOW);             
+}         
 ***
-* **BUILT SUB-SYSTEM IMAGE**
+* **BUILT SUB-SYSTEM IMAGE**     
 
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/IMG20191126173743.jpg)
 ***
 
 ### 2. TESTING PHASE
@@ -178,6 +209,7 @@ int var=digitalRead(2);
 
 * **BUILT SUB-SYSTEM IMAGE**
 
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/IMG20191126173748.jpg)
 ***
 
 ### 2.TESTING PHASE
