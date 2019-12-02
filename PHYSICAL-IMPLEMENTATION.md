@@ -208,8 +208,7 @@ int var=digitalRead(2);
 ***
 
 * **BUILT SUB-SYSTEM IMAGE**
-
-![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/IMG20191126173748.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-08/blob/master/WhatsApp%20Image%202019-12-02%20at%209.21.27%20AM.jpeg)
 ***
 
 ### 2.TESTING PHASE
